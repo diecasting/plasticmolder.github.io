@@ -1,7 +1,13 @@
 {{- /* head.html — Document head with SEO meta and GEO Schema rendering */ -}}
+{{- $languageCode := index (dict "en" "en-US" "de" "de-DE" "ja" "ja-JP" "fr" "fr-FR" "es" "es-ES") .Site.Language.Lang -}}
+{{- $languageName := .Site.Language.LanguageName | default .Site.Language.Lang -}}
+{{- $pageTitle := .Title -}}
+{{- if eq .Kind "taxonomy" -}}
+  {{- $pageTitle = printf "%s in %s" .Title $languageName -}}
+{{- end -}}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ if .IsHome }}{{ $ot := (index hugo.Data.schema.organization .Site.Language.Lang).site_title }}{{ if $ot }}{{ $ot }}{{ else }}{{ .Site.Title }}{{ end }}{{ else }}{{ .Title }} | PlasticMolder{{ end }}</title>
+<title>{{ if .IsHome }}{{ $ot := (index hugo.Data.schema.organization .Site.Language.Lang).site_title }}{{ if $ot }}{{ $ot }}{{ else }}{{ .Site.Title }}{{ end }}{{ else }}{{ $pageTitle }} | PlasticMolder{{ end }}</title>
 {{- $pageDescription := .Site.Params.description -}}
 {{- with .Description -}}
   {{- $pageDescription = . -}}
@@ -21,7 +27,7 @@
 {{- else -}}
 <meta name="robots" content="index,follow">
 {{- end -}}
-{{ with .Site.Language.LanguageCode }}<meta property="og:locale" content="{{ . | replace "-" "_" }}">{{ end }}
+<meta property="og:locale" content="{{ $languageCode | replace "-" "_" }}">
 
 <!-- hreflang alternates -->
 {{ if .IsTranslated -}}
@@ -35,7 +41,7 @@
 {{ end -}}
 
 <!-- Open Graph -->
-<meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
+<meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ $pageTitle }}{{ end }}">
 <meta property="og:description" content="{{ $pageDescription }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:site_name" content="{{ .Site.Title }}">
@@ -44,7 +50,7 @@
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
+<meta name="twitter:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ $pageTitle }}{{ end }}">
 <meta name="twitter:description" content="{{ $pageDescription }}">
 <meta name="twitter:image" content="{{ with .Params.image }}{{ . | absURL }}{{ else }}{{ "images/plastic-injection-molding-factory.webp" | absURL }}{{ end }}">
 

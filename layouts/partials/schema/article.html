@@ -8,7 +8,7 @@
   "name": "{{ .Title | plainify | safeJS }}",
   {{ with .Description }}"description": "{{ . | safeJS }}",{{ end }}
   "url": "{{ .Permalink | safeJS }}",
-  {{ with .Site.Language.LanguageCode }}"inLanguage": "{{ . | safeJS }}",{{ end }}
+  {{ with .Site.Language.Params.locale }}"inLanguage": "{{ . | replace "_" "-" | safeJS }}",{{ end }}
   "mainEntityOfPage": { "@type": "WebPage", "@id": "{{ .Permalink | safeJS }}" },
   {{ with .PublishDate }}"datePublished": "{{ .Format $iso8601 | safeJS }}",{{ end }}
   {{ with .Lastmod }}"dateModified": "{{ .Format $iso8601 | safeJS }}",{{ end }}
