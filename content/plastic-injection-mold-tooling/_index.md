@@ -1,5 +1,5 @@
 ---
-title: "Plastic Injection Mold Tooling: Buyer Requirements and Project Review Guide"
+title: "Plastic Injection Mold Tooling | Buyer Guide"
 description: "Review project requirements for Plastic Injection Mold Tooling, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "Plastic Injection Mold Tooling"

@@ -1,5 +1,5 @@
 ---
-title: "Plastic Connectors Molding: Buyer Requirements and Project Review Guide"
+title: "Plastic Connectors Molding | Buyer Guide"
 description: "Review project requirements for Plastic Connectors Molding, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "Plastic Connectors Molding"

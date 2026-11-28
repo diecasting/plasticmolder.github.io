@@ -1,5 +1,5 @@
 ---
-title: "Plastic Overmolding: Process & Supplier Review Guide"
+title: "Plastic Overmolding | Supplier Review Guide"
 description: "Review plastic overmolding design, material-pairing questions and supplier checks to prepare before requesting an overmolding quote."
 keywords:
     - "overmolding"

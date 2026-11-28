@@ -1,5 +1,5 @@
 ---
-title: "Industries: Buyer Requirements and Project Review Guide"
+title: "Industries | Buyer Guide"
 description: "Review project requirements for Industries, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "Industries"

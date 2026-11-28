@@ -1,5 +1,5 @@
 ---
-title: "Custom Plastic Injection Molding: Buyer Requirements and Project Review Guide"
+title: "Custom Injection Molding | Buyer Guide"
 description: "Review project requirements for Custom Plastic Injection Molding, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "Custom Plastic Injection Molding"

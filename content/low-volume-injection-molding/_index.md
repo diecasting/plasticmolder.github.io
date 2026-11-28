@@ -1,5 +1,5 @@
 ---
-title: "Low Volume Injection Molding: Buyer Requirements and Project Review Guide"
+title: "Low Volume Injection Molding | Buyer Guide"
 description: "Review project requirements for Low Volume Injection Molding, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "Low Volume Injection Molding"

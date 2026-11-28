@@ -1,6 +1,6 @@
 ---
-title: "Consumer Electronics Injection Molding: Design Guide"
-description: "Review consumer electronics injection molding design considerations, cosmetic requirements and supplier questions before requesting a quote."
+title: "Electronics Injection Molding | Design Guide"
+description: "Define cosmetic, thin-wall, assembly and inspection requirements for consumer electronics injection molded parts before requesting supplier quotes."
 keywords:
     - "consumer electronics injection molding"
     - "electronics enclosure molding"
@@ -30,6 +30,18 @@ schema:
 ## Consumer Electronics Injection Molding: A Buyer's Design and RFQ Guide
 
 Consumer electronics programs often combine visual quality with dimensional fit. The supplier review should connect cosmetic standards, part design, tooling, material, process control and inspection to the assembled product.
+
+## Electronics Design Risk Matrix
+
+| Design area | Buyer decision | Evidence to compare |
+|---|---|---|
+| Cosmetic surfaces | Which faces are visible and under what lighting? | Color, texture and defect boundary samples |
+| Thin walls | What flow length and minimum wall must be evaluated? | Fill simulation, tool design and process window proposal |
+| Assembly | What clearances, snap fits or sealing interfaces control function? | Critical dimensions, fixtures and assembly trial criteria |
+| Electronics environment | Which heat, flame, electrical or chemical conditions apply? | Exact material grade and relevant project evidence |
+| Decoration | When are printing, painting or laser steps performed? | Process sequence, handling protection and acceptance criteria |
+
+Specify which risks belong to part design, tool design, molding and decoration. A part that passes isolated dimensional inspection can still fail at the assembly line if seam gaps, flatness or surface protection were not scoped together.
 
 ## Define Appearance and Fit
 
@@ -77,6 +89,8 @@ Warpage can affect seam gaps, flatness and assembly even when the local dimensio
 - Provide annual volume, launch quantity and expected program life.
 - Clarify packaging, decoration, assembly and logistics responsibilities.
 - Confirm the first-article, sampling and production-record expectations.
+- Use the [precision plastic components guide](/en/precision-plastic-components/) to define drawing and measurement expectations.
+- Review [insert molding](/en/insert-molding/) when electrical contacts, fasteners or other inserts are part of the assembly.
 
 This information helps separate design questions from commercial assumptions. Any unresolved item should remain visible in the quotation and project plan.
 

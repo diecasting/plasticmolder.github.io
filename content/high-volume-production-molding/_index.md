@@ -1,5 +1,5 @@
 ---
-title: "High Volume Production Molding: Buyer Requirements and Project Review Guide"
+title: "High Volume Production Molding | Buyer Guide"
 description: "Review project requirements for High Volume Production Molding, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "High Volume Production Molding"

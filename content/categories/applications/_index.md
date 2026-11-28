@@ -1,5 +1,5 @@
 ---
-title: "Applications: Buyer Requirements and Project Review Guide"
+title: "Applications | Buyer Guide"
 description: "Review project requirements for Applications, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "Applications"

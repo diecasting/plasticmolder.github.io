@@ -1,8 +1,12 @@
 ---
-title: "Insert Molding: Buyer Requirements and Project Review Guide"
-description: "Review project requirements for Insert Molding, including material, tooling, quality-document expectations and supplier-evaluation questions."
+title: "Insert Molding | RFQ & Requirements Guide"
+description: "Plan insert molding projects around insert retention, placement, substrate preparation, tooling, inspection and RFQ evidence before quotation."
 keywords:
-    - "Insert Molding"
+    - "insert molding"
+    - "insert molding services"
+    - "metal insert molding"
+    - "insert retention"
+    - "insert molding RFQ"
 translationKey: "insert-molding"
 layout: "landing"
 sections:
@@ -10,85 +14,75 @@ sections:
     - "faq"
     - "rfq"
 service: "insert-molding"
-
-rfq_intro: "Share the drawing, material, expected volume, quality expectations and timing so the project requirements can be reviewed on a documented basis."
+rfq_intro: "Share the insert drawing, substrate material, placement requirement, insert preparation, quality expectations and expected volume so quotations can be compared on the same scope."
 categories:
     - "capabilities"
 schema:
   faq:
-    - question: "What information should a buyer prepare for the Insert Molding review?"
-      answer: "Prepare the current drawing or performance requirement, target material, expected volume, application environment, critical requirements and desired timing."
-    - question: "Which quality questions should be agreed before a quotation?"
-      answer: "Agree the inspection criteria, measurement method, sample or first-article expectations, lot records, change control and any regulatory documentation required for the project."
-    - question: "How should quotations be compared?"
-      answer: "Compare quotations using the same drawing revision, material, volume, quality requirements, tooling assumptions, packaging and delivery responsibilities."
+    - question: "What makes an insert molding RFQ comparable?"
+      answer: "Provide the insert and plastic-part drawings, material specifications, placement tolerances, insert preparation requirements, expected volume, inspection method and tooling ownership model."
+    - question: "Which risks should be reviewed before tool design?"
+      answer: "Review how the insert will be located and retained, whether it needs cleaning or preheating, how the operator or automation will load it, and how pull-out, torque or electrical requirements will be verified."
+    - question: "What quality evidence should be discussed?"
+      answer: "Agree the critical insert position, retention test, visual criteria, material records, first-article expectations, lot traceability and change-control process for the proposed project."
 ---
 
-## Insert Molding at Production Scale
+## Insert Molding: Define Retention Before Comparing Quotes
 
-A reliable insert molding program is a closed loop of insert specification, placement accuracy, resin behavior, and verification. When those elements are managed together, the insert stays located and the bond holds for the life of the part. When placement or preheat is treated casually, inserts shift, sink, or crack the surrounding plastic.
+Insert molding combines a preformed component with a plastic body in one molding cycle. The buyer’s most important decisions are not simply the resin and machine size: insert position, retention, substrate preparation, loading method and verification all determine whether the process can repeat.
 
-## What the Capability Numbers Mean for Your Program
+Start with the function of the insert. A threaded insert may be controlled by torque and pull-out performance. A contact or terminal may depend on position and electrical isolation. A bushing may be controlled by concentricity and wear. The requirement should identify the characteristic that makes the assembled part function.
 
-## How an Insert Molding Program Runs
+## Project Inputs That Change the Process
 
-The point of this structure is assembly reliability. It is what lets your incoming inspection confirm rather than discover a loose insert.
+| Input | Why it matters |
+|---|---|
+| Insert drawing and material | Determines handling, cleaning, preheat and compatibility questions |
+| Plastic-part drawing and datums | Defines how insert position will be measured |
+| Insert placement tolerance | Drives fixture, automation and inspection strategy |
+| Retention requirement | Defines pull-out, torque, push-out or functional tests |
+| Substrate material and grade | Affects shrinkage, stress, bond behavior and processing window |
+| Volume and loading method | Influences manual versus automated insert handling and cavitation |
+| Tool ownership and change control | Clarifies responsibility for insert-related tool changes |
 
-## Choosing the Right Resin
+If the insert preparation or placement method is left to assumption, two quotations may price different production systems. Make the loading, orientation and verification method explicit.
 
-Resin choice around an insert drives bond, stress, and cost more than any other decision. The table below maps common thermoplastics to insert-molding properties.
+## Review Insert Location and Tool Design
 
-| Resin | Key properties | Typical insert applications |
-|-------|----------------|----------------------|
-| PA6 / PA66 | Strength, wear resistance | Bushings, threaded bosses |
-| PPS | Chemical and heat resistance | Electrical, under-hood |
-| PBT | Dimensional stability, insulation | Contacts, terminals |
-| PC | Impact, clarity | Sensor housings |
-| POM | Low friction, stability | Bearings, sleeves |
-| Glass-filled PA | Rigidity | Structural inserts |
+The tool must locate the insert repeatably and hold it against injection pressure. Ask how the design prevents rotation, axial movement, flash around the insert and resin leakage along mating surfaces. Review access for loading, sensor placement and removal of rejected parts.
 
-Selection is matched to function, environment, and regulatory needs. For heat-stabilized or flame-retardant applications, the grade is qualified and documented from the first lot.
+Where inserts are loaded by hand, operator access and mistake-proofing matter. Where automated loading is proposed, define the insert presentation, cycle interface and recovery method for a misplaced insert. The [precision plastic components guide](/en/precision-plastic-components/) provides a companion framework for datum and inspection planning.
 
-## Equipment and Plant Capacity
+## Evaluate Substrate Preparation
 
-## Applications and Where They Fail
+Ask whether the insert needs cleaning, drying, preheating, surface treatment or a bonding aid. The answer depends on the insert material, contamination risk, coating, resin and required retention. Any preparation step should have an acceptance method and a maximum delay before molding where the process is time-sensitive.
 
-*Insert molded components where insert position and retention determine field reliability.*
+Do not accept a generic adhesion claim without the exact insert condition, resin, process window and test method. The quotation should state whether preparation equipment and handling are included.
 
-Insert molding appears wherever a plastic part needs a functional metal feature. Each application carries its own failure mode, and process controls are tuned to the requirement rather than applied generically:
+## Agree Inspection and Acceptance
 
-- **Threaded inserts and bosses** — torque retention and position dominate.
-- **Electrical contacts and terminals** — insulation and dimensional precision are non-negotiable.
-- **Bushings and bearings** — concentricity and low friction drive wear life.
-- **Sensors and ferrite cores** — position and encapsulation prevent movement.
-- **Sealed metal-plastic assemblies** — bonding prevents corrosion and loosening.
+The inspection plan should distinguish insert presence from insert position and retention. Typical checks may include visual seating, dimensional position, pull-out or torque testing, electrical continuity, destructive sectioning or other project-specific methods.
 
-## Quality and Compliance Expectations
+Define sampling, fixtures, measurement uncertainty and record requirements before the first production lot. The approved first article should show where the insert is measured and how the test is performed. Ongoing checks should use the same method so results remain comparable.
 
-## Cost and Lead-Time Drivers
+## Compare Total Scope, Not Only Piece Price
 
-Buyers often fixate on piece price, but the total cost of an insert molding program is set earlier and elsewhere:
+Compare quotations using the same insert revision, substrate material, placement tolerance, loading method, preparation requirement, cavitation and quality evidence. Clarify whether insert cost, handling equipment, qualification samples, testing, packaging and scrap responsibility are included.
 
-- **Tool complexity and cavitation** — insert-handling molds cost more; the right balance depends on volume.
-- **Insert cost and plating** — plated or precision inserts add material cost.
-- **Tolerance and finish** — tighter specs and critical surfaces add process cost.
-- **Secondary operations** — torque testing, welding, and assembly add handling but can lower landed cost versus multiple suppliers.
-- **Volume and cadence** — steady runs amortize setup and stabilize pricing.
+Insert molding can reduce assembly steps, but it adds process dependencies. The most useful quote makes those dependencies visible rather than hiding them in a single piece price.
 
-## Common Defects and How They Are Prevented
+## Insert Molding RFQ Checklist
 
-## Related Capabilities
-
-Insert molding is one option in a broader molding toolkit. Pair it with [Overmolding](/en/overmolding/) for soft-touch multi-material parts, [Two-shot Injection Molding](/en/two-shot-injection-molding/) for molded-in-color assemblies, or [Automotive Injection Molding](/en/automotive-injection-molding/) for high-volume automotive programs, and [Plastic Injection Molding Services](/en/plastic-injection-molding-services/) for the complete program. See the [homepage](/en/) for the full capability overview.
-## Project Review Checklist
-
-- Confirm the current drawing and revision.
-- Define the target material or performance requirement.
-- Record CTQs, cosmetic limits and acceptance methods.
-- Define expected volume, ramp and packaging requirements.
-- Clarify tooling ownership and change control.
-- Request project-specific quality and inspection evidence.
+- Provide current insert and plastic-part drawings.
+- State insert material, coating and preparation constraints.
+- Define insert position and retention requirements.
+- Explain how the insert will be supplied and oriented.
+- Confirm the substrate resin, grade and permitted alternatives.
+- Provide volume, launch quantity and forecast assumptions.
+- Define pull-out, torque, electrical or visual acceptance methods.
+- Clarify tool ownership, insert-related changes and maintenance.
+- Request first-article and production-record expectations.
 
 ## Related Project Guidance
 
-Review the [OEM plastic parts supplier guide](/en/oem-plastic-parts-manufacturer/) and [precision plastic components guide](/en/precision-plastic-components/) for additional evaluation questions. Return to the [homepage](/en/) for the project guidance index.
+Use the [OEM plastic parts supplier guide](/en/oem-plastic-parts-manufacturer/) for program-level responsibility, [overmolding](/en/overmolding/) for multi-material surface requirements, and [two-shot injection molding](/en/two-shot-injection-molding/) when the process decision involves sequential molded materials.

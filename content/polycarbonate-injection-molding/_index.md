@@ -1,5 +1,5 @@
 ---
-title: "Polycarbonate Injection Molding: Buyer Requirements and Project Review Guide"
+title: "Polycarbonate Injection Molding | Guide"
 description: "Review project requirements for Polycarbonate Injection Molding, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "Polycarbonate Injection Molding"

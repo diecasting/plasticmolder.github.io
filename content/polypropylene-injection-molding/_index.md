@@ -1,5 +1,5 @@
 ---
-title: "Polypropylene Injection Molding: Buyer Requirements and Project Review Guide"
+title: "Polypropylene Injection Molding | Guide"
 description: "Review project requirements for Polypropylene Injection Molding, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "Polypropylene Injection Molding"

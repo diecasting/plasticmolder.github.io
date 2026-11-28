@@ -1,5 +1,5 @@
 ---
-title: "Automotive Injection Molding: Buyer Requirements and Project Review Guide"
+title: "Automotive Injection Molding | Buyer Guide"
 description: "Review project requirements for Automotive Injection Molding, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "Automotive Injection Molding"

@@ -1,6 +1,6 @@
 ---
-title: "OEM Plastic Parts Manufacturer: Supplier Review Guide"
-description: "Review OEM plastic parts manufacturing models, project inputs, tooling ownership, quality documents and supplier questions before requesting a quotation."
+title: "OEM Plastic Parts Manufacturer | Buyer Guide"
+description: "Evaluate OEM plastic part suppliers with a structured program brief, quality evidence, tooling ownership and quotation comparison checklist."
 keywords:
     - "OEM plastic parts"
     - "OEM supplier qualification"
@@ -32,6 +32,22 @@ schema:
 Choosing an OEM plastic manufacturer starts with a clear match between the product requirement and the supplier's demonstrated scope. The review should cover the drawing, material, tooling, quality evidence, forecast, ownership and communication model before a supplier is selected.
 
 This guide describes the questions a buying team can use during project evaluation. It does not confirm that any particular service is provided by PlasticMolder.
+
+## Buyer Decision Matrix
+
+| Buyer stage | Decision to make | Minimum record |
+|---|---|---|
+| Feasibility | Is the current design ready for a comparable quotation? | Drawing revision, model, target material and unresolved design questions |
+| Supplier scope | Which legal entity, site and operations would perform the work? | Responsibility matrix with internal, outsourced and customer-supplied steps |
+| Tooling | How will the tool be specified, owned, changed and accepted? | Cavitation plan, ownership, maintenance and approval milestones |
+| Quality | Which evidence will release samples and production? | Inspection plan, first-article scope, lot records and change control |
+| Commercial | Which assumptions make quotes comparable? | Volume, forecast, packaging, Incoterms, exclusions and validity period |
+
+## Clarify Build-to-Print Responsibilities
+
+An OEM plastic parts program may be based on a fully released drawing, a performance specification, or a design that is still being developed. The buyer should state which engineering decisions are fixed and which require supplier input. Clarify who owns material selection, tolerance assignment, tool design approval, sample disposition, inspection strategy and engineering changes.
+
+When the supplier proposes a change, require the technical reason, affected characteristics, cost impact and proposed production cut-in date. This keeps DFM work traceable instead of turning it into an informal side conversation.
 
 ## Define the Program Before Comparing Suppliers
 
@@ -87,6 +103,8 @@ Packaging, Incoterms, documentation and logistics responsibilities should be inc
 - Agree on forecast, capacity assumptions and delivery method.
 - Confirm inspection records, lot records and document-retention expectations.
 - List commercial exclusions, assumptions and required approvals.
+- Link the program brief to the [precision component drawing guide](/en/precision-plastic-components/) when dimensional acceptance is critical.
+- Use the [insert molding guide](/en/insert-molding/) when metal inserts or encapsulated components form part of the program.
 
 This checklist supports supplier comparison without assuming that any listed service is available. The quotation and any later project plan should be the controlling evidence.
 

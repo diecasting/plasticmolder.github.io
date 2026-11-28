@@ -1,6 +1,6 @@
 ---
-title: "Precision Plastic Components: Drawing and Inspection Guide"
-description: "Plan precision plastic component requirements, tolerances, material risks, DFM questions and inspection expectations before requesting a quotation."
+title: "Precision Plastic Components | Buyer Guide"
+description: "Prepare precision plastic component drawings with functional tolerances, datum strategy, material constraints and an inspection plan suppliers can quote."
 keywords:
     - "precision plastic components"
     - "precision plastic parts"
@@ -37,6 +37,18 @@ Precision-component sourcing starts with the function of the part, not a generic
 For each critical feature, define why the tolerance matters. Include the mating part, datum references, allowable deviation and the failure mode the requirement protects. A drawing that assigns the same tight tolerance to every surface can increase cost without improving the function that determines acceptance.
 
 The RFQ should state the target resin or performance requirement, expected annual volume, program life, cosmetic class and any regulatory or documentation needs. These inputs allow technical feasibility and commercial assumptions to be reviewed against the actual project.
+
+## Tolerance Decision Table
+
+| Requirement | What the buyer should define | Evidence to request |
+|---|---|---|
+| Fit or assembly | Mating interface, datum scheme and allowed clearance | Fixture method and measurement uncertainty |
+| Sealing | Critical surfaces, compression or flatness requirement | Leak, pressure or surface measurement method |
+| Function | Load, motion, electrical or chemical exposure | Material data and part-specific validation proposal |
+| Appearance | Visible areas, color, texture and cosmetic limits | Lighting, viewing distance and approved boundary samples |
+| Regulatory | Exact standard, market and documentation route | Material declaration and scope tied to the proposed supplier |
+
+The same geometry can be moldable and still be difficult to inspect. Review the drawing, manufacturing method and measurement strategy together before accepting a tolerance.
 
 ## Review Drawing and Tolerance Assumptions
 
@@ -81,4 +93,4 @@ The lowest piece price is not a complete comparison when tooling ownership, insp
 
 ## Related Capabilities
 
-Review the [plastic injection molding process](/en/plastic-injection-molding/), [precision injection molding considerations](/en/precision-injection-molding/), and [injection mold manufacturing](/en/plastic-injection-mold-manufacturing/). For controlled-part or regulated projects, use the [cleanroom injection molding](/en/cleanroom-injection-molding/) and [precision medical molding](/en/precision-medical-molding/) guides to prepare supplier questions. Return to the [homepage](/en/) for the broader project overview.
+Review the [plastic injection molding process](/en/plastic-injection-molding/), [precision injection molding considerations](/en/precision-injection-molding/), and [injection mold manufacturing](/en/plastic-injection-mold-manufacturing/). When component requirements form part of a larger program, use the [OEM plastic parts supplier guide](/en/oem-plastic-parts-manufacturer/) to define supplier scope and change control. For controlled-part or regulated projects, use the [cleanroom injection molding](/en/cleanroom-injection-molding/) and [precision medical molding](/en/precision-medical-molding/) guides to prepare supplier questions. Return to the [homepage](/en/) for the broader project overview.

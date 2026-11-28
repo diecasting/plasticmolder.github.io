@@ -6,7 +6,7 @@
     <h1 class="hero-title">{{ .Title | default $localized.name }}</h1>
     <p class="hero-description">{{ with .Params.hero_subtitle }}{{ . }}{{ else }}{{ with .Description }}{{ . }}{{ else }}{{ $localized.slogan }}{{ end }}{{ end }}</p>
     <div class="hero-cta">
-      <a href="#rfq" class="btn btn-primary btn-lg">Request a Project Review</a>
+      <a href="#rfq" class="btn btn-primary btn-lg">Send Project for Review</a>
     </div>
   </div>
 </section>

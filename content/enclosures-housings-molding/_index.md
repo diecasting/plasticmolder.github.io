@@ -1,5 +1,5 @@
 ---
-title: "Enclosures Housings Molding: Buyer Requirements and Project Review Guide"
+title: "Enclosures Housings Molding | Buyer Guide"
 description: "Review project requirements for Enclosures Housings Molding, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "Enclosures Housings Molding"

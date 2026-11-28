@@ -1,5 +1,5 @@
 ---
-title: "Medical Device Components Molding: Buyer Requirements and Project Review Guide"
+title: "Medical Device Molding | Buyer Guide"
 description: "Review project requirements for Medical Device Components Molding, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "Medical Device Components Molding"

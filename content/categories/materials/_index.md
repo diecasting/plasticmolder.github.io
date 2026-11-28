@@ -1,5 +1,5 @@
 ---
-title: "Materials: Buyer Requirements and Project Review Guide"
+title: "Materials | Buyer Guide"
 description: "Review project requirements for Materials, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "Materials"

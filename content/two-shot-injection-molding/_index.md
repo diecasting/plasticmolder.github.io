@@ -1,5 +1,5 @@
 ---
-title: "Two Shot Injection Molding: Buyer Requirements and Project Review Guide"
+title: "Two Shot Injection Molding | Buyer Guide"
 description: "Review project requirements for Two Shot Injection Molding, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "Two Shot Injection Molding"

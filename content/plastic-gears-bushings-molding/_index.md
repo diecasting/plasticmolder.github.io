@@ -1,5 +1,5 @@
 ---
-title: "Plastic Gears Bushings Molding: Buyer Requirements and Project Review Guide"
+title: "Plastic Gears Bushings Molding | Buyer Guide"
 description: "Review project requirements for Plastic Gears Bushings Molding, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "Plastic Gears Bushings Molding"

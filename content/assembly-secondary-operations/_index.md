@@ -1,5 +1,5 @@
 ---
-title: "Assembly Secondary Operations: Buyer Requirements and Project Review Guide"
+title: "Assembly Secondary Operations | Buyer Guide"
 description: "Review project requirements for Assembly Secondary Operations, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "Assembly Secondary Operations"

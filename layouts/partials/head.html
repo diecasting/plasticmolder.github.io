@@ -1,7 +1,7 @@
 {{- /* head.html — Document head with SEO meta and GEO Schema rendering */ -}}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ if .IsHome }}{{ $ot := (index hugo.Data.schema.organization .Site.Language.Lang).site_title }}{{ if $ot }}{{ $ot }}{{ else }}{{ .Site.Title }}{{ end }}{{ else }}{{ .Title }} — {{ .Site.Title }}{{ end }}</title>
+<title>{{ if .IsHome }}{{ $ot := (index hugo.Data.schema.organization .Site.Language.Lang).site_title }}{{ if $ot }}{{ $ot }}{{ else }}{{ .Site.Title }}{{ end }}{{ else }}{{ .Title }} | PlasticMolder{{ end }}</title>
 {{- $pageDescription := .Site.Params.description -}}
 {{- with .Description -}}
   {{- $pageDescription = . -}}
@@ -21,7 +21,7 @@
 {{- else -}}
 <meta name="robots" content="index,follow">
 {{- end -}}
-{{ with .Site.Language.Params.locale }}<meta property="og:locale" content="{{ . | replace "-" "_" }}">{{ end }}
+{{ with .Site.Language.LanguageCode }}<meta property="og:locale" content="{{ . | replace "-" "_" }}">{{ end }}
 
 <!-- hreflang alternates -->
 {{ if .IsTranslated -}}

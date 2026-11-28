@@ -1,5 +1,5 @@
 ---
-title: "EV Battery Components Molding: Buyer Requirements and Project Review Guide"
+title: "EV Battery Components Molding | Buyer Guide"
 description: "Review project requirements for EV Battery Components Molding, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "EV Battery Components Molding"

@@ -1,5 +1,5 @@
 ---
-title: "Precision Injection Molding: Process & RFQ Guide"
+title: "Precision Injection Molding | RFQ Guide"
 description: "Review precision injection molding considerations, tooling interactions, inspection questions and project inputs before discussing a quotation."
 keywords:
     - "precision injection molding"

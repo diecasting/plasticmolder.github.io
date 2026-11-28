@@ -1,5 +1,5 @@
 ---
-title: "Medical Plastic Injection Molding: Buyer Requirements and Project Review Guide"
+title: "Medical Plastic Molding | Buyer Guide"
 description: "Review project requirements for Medical Plastic Injection Molding, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "Medical Plastic Injection Molding"

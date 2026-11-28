@@ -1,5 +1,5 @@
 ---
-title: "Rapid Tooling: Buyer Requirements and Project Review Guide"
+title: "Rapid Tooling | Buyer Guide"
 description: "Review project requirements for Rapid Tooling, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "Rapid Tooling"

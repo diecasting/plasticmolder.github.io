@@ -1,5 +1,5 @@
 ---
-title: "Custom Plastic Parts Manufacturer: Buyer Requirements and Project Review Guide"
+title: "Custom Plastic Parts Manufacturer | Guide"
 description: "Review project requirements for Custom Plastic Parts Manufacturer, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "Custom Plastic Parts Manufacturer"

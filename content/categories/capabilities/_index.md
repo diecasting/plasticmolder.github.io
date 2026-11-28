@@ -1,5 +1,5 @@
 ---
-title: "Capabilities: Buyer Requirements and Project Review Guide"
+title: "Capabilities | Buyer Guide"
 description: "Review project requirements for Capabilities, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "Capabilities"

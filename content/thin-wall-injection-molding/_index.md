@@ -1,5 +1,5 @@
 ---
-title: "Thin Wall Injection Molding: Buyer Requirements and Project Review Guide"
+title: "Thin Wall Injection Molding | Buyer Guide"
 description: "Review project requirements for Thin Wall Injection Molding, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
     - "Thin Wall Injection Molding"
