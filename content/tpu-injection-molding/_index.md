@@ -1,102 +1,53 @@
 ---
-title: "TPU Injection Molding"
-description: "TPU injection molding for soft-touch grips, seals, and wheels with elastomeric flexibility and abrasion resistance on 50T-800T presses."
+title: "TPU Injection Molding: Buyer Requirements and Project Review Guide"
+description: "Review project requirements for TPU Injection Molding, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
-    - "TPU injection molding"
-    - "TPU molding"
-    - "thermoplastic polyurethane parts"
-    - "soft touch molding"
-    - "TPU sealing parts"
+    - "TPU Injection Molding"
 translationKey: "tpu-injection-molding"
 layout: "landing"
 sections:
     - "hero"
-    - "capabilities"
-    - "process"
-    - "specification"
-    - "materials"
-    - "industries"
-    - "certifications"
     - "faq"
     - "rfq"
 service: "tpu-injection-molding"
+
+rfq_intro: "Share the drawing, material, expected volume, quality expectations and timing so the project requirements can be reviewed on a documented basis."
 categories:
     - "materials"
-materials:
-    - "TPU"
-    - "TPE"
-applications:
-    - "Soft-touch grips"
-    - "Seals"
-    - "Wheels"
-    - "Gaskets"
-industries:
-    - "consumer"
-    - "medical"
-    - "industrial"
-manufacturing_spec:
-    tonnage_range: "50T - 800T"
-    shot_weight: "up to 1500 g"
-    tolerance: "±0.03 mm"
-    mold_life: "300,000 - 1,000,000 shots"
-    tooling_lead_time: "20 - 40 days"
-    annual_capacity: "30,000,000+ parts"
-surface_finishing:
-    - "Soft-touch texturing"
-    - "Pad printing"
-    - "Laser engraving"
-    - "Bond testing"
-geo_entity: "Dongguan, Guangdong, China"
-image: "images/custom-plastic-parts-manufacturing.webp"
 schema:
   faq:
-    - question: "What is TPU used for?"
-      answer: "TPU provides elastomeric flexibility with abrasion and oil resistance, used for grips, seals, wheels, and protective parts where rubber-like feel matters."
-    - question: "How is TPU different from TPE?"
-      answer: "TPU is a specific class of thermoplastic elastomer with higher abrasion and oil resistance; TPE is a broader family. We pick the grade by the flex and environment the part sees."
-    - question: "Can TPU be overmolded?"
-      answer: "Yes. TPU is commonly overmolded onto rigid substrates for soft-touch grips and seals; bond strength is validated during tool tryout."
+    - question: "What information should a buyer prepare for the TPU Injection Molding review?"
+      answer: "Prepare the current drawing or performance requirement, target material, expected volume, application environment, critical requirements and desired timing."
+    - question: "Which quality questions should be agreed before a quotation?"
+      answer: "Agree the inspection criteria, measurement method, sample or first-article expectations, lot records, change control and any regulatory documentation required for the project."
+    - question: "How should quotations be compared?"
+      answer: "Compare quotations using the same drawing revision, material, volume, quality requirements, tooling assumptions, packaging and delivery responsibilities."
 ---
 
-## TPU Injection Molding at Production Scale
+## Project Review Guide
 
-TPU injection molding puts elastomeric feel where the user actually touches. Grips, seals, and wheels rely on TPU because it flexes, resists abrasion, and survives oils that would destroy softer rubbers.
+This topic should be reviewed through the project requirements rather than through a general service claim. Begin with the part, application, material, expected volume and acceptance criteria.
 
-TPU behaves like a flexible solid, not a free-flowing resin, so fill and packing need care. Too cold and it shorts; too hot and it degrades. The process window is narrower than for rigid plastics, and we lock it on validation.
+## Prepare the Technical Inputs
 
-## What the Capability Numbers Mean for Your Program
+Provide the current drawing or performance requirement, material constraints, critical characteristics and any inspection expectations. Confirm which decisions remain open before requesting a quotation.
 
-The specifications define the envelope in which tpu injection molding stays predictable. A press range of 50T - 800T covers parts from small precision features to larger functional components without splitting the program across vendors. Tolerances of ±0.03 mm describe where critical features are controlled rather than left to chance.
+## Review Tooling and Manufacturing Questions
 
-Mold life rated at 300,000 - 1,000,000 shots is a maintenance plan, not a sales figure. Tools are serviced by shot count so wear never surprises a shipment. Tooling lead time of 20 - 40 days reflects complexity and validation, and an annual capacity above 30,000,000 parts signals a floor built for sustained volume.
+Clarify tool ownership, change control, required evidence and responsibility for each development or production step. Where information is not available, record it as an open project question rather than an assumed capability.
 
-## How a Program Runs
+## Submit an Inquiry
 
-1. **Design for manufacturability.** Geometry, gate location, and draft are reviewed so the part molds predictably and meets function.
-2. **Material and tool selection.** Resin grade and tool steel are chosen for the performance, volume, and life the program requires.
-3. **Tool fabrication.** The mold is machined, with hot-runner or multi-cavity features where the program specifies them.
-4. **Molding and process setup.** Parameters are developed and locked so fill, pack, and cooling stay inside the validated window.
-5. **In-process verification.** Critical dimensions are checked with gauges and CMM; results are recorded for traceability.
-6. **Packaging and shipment.** Parts are inspected, packed, and shipped against the agreed quality and delivery plan.
+Use the RFQ form to provide the drawing, volume, quality expectations and timing so the project can be reviewed on a documented basis.
+## Project Review Checklist
 
-## Material and Application Fit
+- Confirm the current drawing and revision.
+- Define the target material or performance requirement.
+- Record CTQs, cosmetic limits and acceptance methods.
+- Define expected volume, ramp and packaging requirements.
+- Clarify tooling ownership and change control.
+- Request project-specific quality and inspection evidence.
 
-Material hardness and grade are matched to flex, abrasion, and regulatory needs. For overmolded grips we validate the TPU-to-substrate bond before production.
+## Related Project Guidance
 
-<figure>
-{{< img src="images/custom-plastic-parts-manufacturing.webp" alt="TPU Injection Molding produced in Dongguan, China" >}}
-<figcaption>TPU Injection Molding molded on the Dongguan floor with closed-loop process control.</figcaption>
-</figure>
-
-## Related capabilities
-
-- [Overmolding](/en/overmolding/)
-- [Medical Plastic Injection Molding](/en/medical-plastic-injection-molding/)
-- [Consumer Electronics Injection Molding](/en/consumer-electronics-injection-molding/)
-- [Industrial Plastic Injection Molding](/en/industrial-plastic-injection-molding/)
-
-
-## Related Applications
-
-- [Enclosures & Housings Molding](/en/enclosures-housings-molding/)
-- [Medical Device Components Molding](/en/medical-device-components-molding/)
+Review the [OEM plastic parts supplier guide](/en/oem-plastic-parts-manufacturer/) and [precision plastic components guide](/en/precision-plastic-components/) for additional evaluation questions. Return to the [homepage](/en/) for the project guidance index.

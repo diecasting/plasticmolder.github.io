@@ -1,4 +1,3 @@
-{{- /* footer.html — Premium industrial 4-column footer */ -}}
 <footer class="site-footer">
   <div class="footer-container">
     <div class="footer-col footer-brand">
@@ -6,56 +5,9 @@
       <div class="f-name brand-visually-hidden">{{ .Site.Title }}</div>
       <p>{{ .Site.Params.description }}</p>
     </div>
-
-    <div class="footer-col">
-      <h4>Company</h4>
-      <ul>
-        <li><a href='/en/#capabilities'>About PlasticMolder</a></li>
-        <li><a href='/en/#capabilities'>Manufacturing Capability</a></li>
-        <li><a href='/en/#certifications'>Quality Control</a></li>
-      </ul>
-    </div>
-
-    <div class="footer-col">
-      <h4>Services</h4>
-      <ul>
-        <li><a href="/en/plastic-injection-molding/">Injection Molding</a></li>
-        <li><a href="/en/plastic-injection-mold-manufacturing/">Plastic Mold Making</a></li>
-        <li><a href="/en/prototype-injection-molding/">Prototype Manufacturing</a></li>
-        <li><a href="/en/custom-plastic-injection-molding/">Custom Injection Molding</a></li>
-        <li><a href="/en/overmolding/">Overmolding &amp; Secondary</a></li>
-      </ul>
-    </div>
-
-    <div class="footer-col">
-      <h4>Resources</h4>
-      <ul>
-        <li><a href="https://plasticmolder.com/blog/" target="_blank" rel="noopener">Blog</a></li>
-        <li><a href='/en/#faq'>FAQ</a></li>
-        <li><a href='/en/#capabilities'>Design Guide</a></li>
-      </ul>
-    </div>
-
-    <div class="footer-col">
-      <h4>Topics</h4>
-      <ul>
-        <li><a href="/en/categories/materials/">Materials</a></li>
-        <li><a href="/en/categories/applications/">Applications</a></li>
-        <li><a href="/en/categories/industries/">Industries</a></li>
-        <li><a href="/en/categories/capabilities/">Capabilities</a></li>
-      </ul>
-    </div>
-
-    <div class="footer-col">
-      <h4>Contact</h4>
-      <ul class="footer-contact">
-        <li><span class="fc-label">Company</span><span class="fc-value">{{ hugo.Data.schema.organization.identity.legal_name }}</span></li>
-        <li><span class="fc-label">Email</span><a class="fc-value" href="https://formspree.io/f/xwvgzljg">vincent@plasticmolder.com</a></li>
-        <li><span class="fc-label">Address</span><span class="fc-value">{{ .Site.Params.contact.address }}</span></li>
-      </ul>
-    </div>
+    <div class="footer-col"><h4>Project Guidance</h4><ul><li><a href="/en/">Home</a></li><li><a href="/en/oem-plastic-parts-manufacturer/">OEM Supplier Review</a></li><li><a href="/en/precision-plastic-components/">Component Requirements</a></li></ul></div>
+    <div class="footer-col"><h4>Topics</h4><ul><li><a href="/en/categories/materials/">Materials</a></li><li><a href="/en/categories/applications/">Applications</a></li><li><a href="/en/categories/industries/">Industries</a></li><li><a href="/en/categories/capabilities/">Capabilities</a></li></ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul class="footer-contact"><li><span class="fc-label">Company</span><span class="fc-value">PlasticMolder</span></li><li><a class="fc-value" href="#rfq">Project inquiry form</a></li></ul></div>
   </div>
-  <div class="footer-bottom">
-    <p>&copy; {{ now.Format "2006" }} {{ .Site.Params.footer.copyright | default .Site.Title }}. All rights reserved.</p>
-  </div>
+  <div class="footer-bottom"><p>&copy; {{ now.Format "2006" }} {{ .Site.Params.footer.copyright | default .Site.Title }}. All rights reserved.</p></div>
 </footer>

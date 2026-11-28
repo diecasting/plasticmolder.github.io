@@ -1,26 +1,14 @@
-{{- /* sections/capabilities.html — Capabilities grid
-   Data: manufacturing.toml process_types and equipment */ -}}
-{{- $lang := .Page.Language.Lang -}}
-{{- $mfg := hugo.Data.schema.manufacturing -}}
-{{- $mfgLocalized := index $mfg $lang -}}
 <section class="section section-capabilities" id="capabilities">
   <div class="container">
-    <h2 class="section-title">Our Capabilities</h2>
-    {{ with $mfgLocalized.capabilities_description }}<p class="section-description">{{ . }}</p>{{ end }}
+    <h2 class="section-title">Project Areas to Define</h2>
+    <p class="section-description">Clarify technical and commercial requirements before comparing suppliers.</p>
     <div class="capabilities-grid">
-      {{ range $i, $pt := $mfgLocalized.process_types }}
-      <div class="capability-card">
-        <h3>{{ $pt }}</h3>
-      </div>
-      {{ end }}
+      <div class="capability-card"><h3>Drawing and requirements</h3></div>
+      <div class="capability-card"><h3>Material selection</h3></div>
+      <div class="capability-card"><h3>Tooling and change control</h3></div>
+      <div class="capability-card"><h3>Inspection and acceptance</h3></div>
+      <div class="capability-card"><h3>Packaging and delivery</h3></div>
+      <div class="capability-card"><h3>Project responsibility matrix</h3></div>
     </div>
-    {{ with $mfg.equipment.key_equipment }}
-    <div class="equipment-list">
-      <h3>Key Equipment</h3>
-      <ul>
-        {{ range . }}<li>{{ . }}</li>{{ end }}
-      </ul>
-    </div>
-    {{ end }}
   </div>
 </section>

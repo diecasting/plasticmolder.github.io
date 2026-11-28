@@ -1,47 +1,52 @@
 ---
-title: "Plastic Injection Molding & Custom Plastic Manufacturing"
-description: "PlasticMolder provides plastic injection molding, custom plastic parts, mold tooling, and production services for automotive, medical, electronics, EV, and industrial customers worldwide."
+title: "Plastic Injection Molding: Project Planning Guide"
+description: "Review plastic injection molding project inputs, drawing requirements, material questions, tooling assumptions and supplier-evaluation criteria."
 keywords:
-  - "Plastic Injection Molding"
-  - "Custom Plastic Parts"
-  - "Plastic Mold Tooling"
-  - "Precision Injection Molding"
-  - "OEM Plastic Parts"
-  - "Prototype Injection Molding"
+    - "Plastic Injection Molding"
 translationKey: "home"
-hero_subtitle: "Plastic injection molding, mold tooling, and custom plastic parts manufacturing for global OEM customers."
+layout: "landing"
 sections:
-  - hero
-  - trust-bar
-  - capability-overview
-  - capabilities
-  - services
-  - process
-  - certifications
-  - industries
-  - faq
-  - rfq
-image: "images/plastic-injection-molding-factory.webp"
-images:
-  - "images/plastic-injection-molding-factory.webp"
-services:
-  - "/plastic-injection-molding/"
-  - "/plastic-injection-mold-manufacturing/"
-  - "/prototype-injection-molding/"
-  - "/low-volume-injection-molding/"
-  - "/oem-plastic-parts-manufacturer/"
+    - "hero"
+    - "faq"
+    - "rfq"
+
+rfq_intro: "Share the drawing, material, expected volume, quality expectations and timing so the project requirements can be reviewed on a documented basis."
+categories:
+    - "capabilities"
 schema:
   faq:
-    - question: "What does a plastic injection molding manufacturer in China typically provide?"
-      answer: "A full-service plastic injection molding manufacturer in China such as PlasticMolder provides DFM analysis, mold design and manufacturing, serial production, insert and overmolding, secondary operations, and quality inspection. We support projects from prototype through high-volume production under one roof in Dongguan."
-    - question: "Which plastics and resin grades can you mold?"
-      answer: "We process commodity and engineering thermoplastics including ABS, PC, PP, PA6, PA66, POM, and TPU, as well as glass-filled and flame-retardant grades. Material selection is matched to your mechanical, thermal, and regulatory requirements."
-    - question: "What is your minimum order quantity for injection molding?"
-      answer: "We support low-volume injection molding from a few hundred parts using soft-tooling and bridge production, all the way to multi-cavity high-volume runs. Prototype tooling lets you validate form, fit, and function before committing to hardened steel production molds."
-    - question: "Do you manufacture the molds in-house?"
-      answer: "Yes. Our in-house tool room designs and builds injection molds, including multi-cavity, hot-runner, insert, and overmolding tools. In-house mold manufacturing shortens lead times and gives us full control over dimensional accuracy and maintenance."
-    - question: "Which industries do you serve?"
-      answer: "We serve automotive, medical, electronics, EV and energy storage, and general industrial markets. Each segment is supported with the relevant material traceability, tolerances, and quality documentation it requires."
-    - question: "How do you ensure part quality?"
-      answer: "Quality control combines incoming material verification, in-process SPC, first-article inspection, and final dimensional reporting. Our manufacturing system is built around repeatable processes, calibrated metrology, and continuous improvement."
+    - question: "What information should a buyer prepare for the Plastic Injection Molding review?"
+      answer: "Prepare the current drawing or performance requirement, target material, expected volume, application environment, critical requirements and desired timing."
+    - question: "Which quality questions should be agreed before a quotation?"
+      answer: "Agree the inspection criteria, measurement method, sample or first-article expectations, lot records, change control and any regulatory documentation required for the project."
+    - question: "How should quotations be compared?"
+      answer: "Compare quotations using the same drawing revision, material, volume, quality requirements, tooling assumptions, packaging and delivery responsibilities."
 ---
+
+## Project Review Guide
+
+This topic should be reviewed through the project requirements rather than through a general service claim. Begin with the part, application, material, expected volume and acceptance criteria.
+
+## Prepare the Technical Inputs
+
+Provide the current drawing or performance requirement, material constraints, critical characteristics and any inspection expectations. Confirm which decisions remain open before requesting a quotation.
+
+## Review Tooling and Manufacturing Questions
+
+Clarify tool ownership, change control, required evidence and responsibility for each development or production step. Where information is not available, record it as an open project question rather than an assumed capability.
+
+## Submit an Inquiry
+
+Use the RFQ form to provide the drawing, volume, quality expectations and timing so the project can be reviewed on a documented basis.
+## Project Review Checklist
+
+- Confirm the current drawing and revision.
+- Define the target material or performance requirement.
+- Record CTQs, cosmetic limits and acceptance methods.
+- Define expected volume, ramp and packaging requirements.
+- Clarify tooling ownership and change control.
+- Request project-specific quality and inspection evidence.
+
+## Related Project Guidance
+
+Review the [OEM plastic parts supplier guide](/en/oem-plastic-parts-manufacturer/) and [precision plastic components guide](/en/precision-plastic-components/) for additional evaluation questions. Return to the [homepage](/en/) for the project guidance index.

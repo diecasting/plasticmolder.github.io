@@ -1,26 +1,13 @@
-{{- /* sections/specification.html — Technical specifications
-   Data: manufacturing.toml equipment tonnage, products.toml material grades */ -}}
-{{- $lang := .Page.Language.Lang -}}
-{{- $mfg := hugo.Data.schema.manufacturing -}}
-{{- $products := hugo.Data.schema.products -}}
 <section class="section section-specification" id="specification">
   <div class="container">
-    <h2 class="section-title">Technical Specifications</h2>
+    <h2 class="section-title">Project-Specific Requirements</h2>
     <div class="spec-grid">
-      {{ with $mfg.equipment.tonnage_range_min }}
-      <div class="spec-item">
-        <span class="spec-label">Machine Tonnage Range</span>
-        <span class="spec-value">{{ $mfg.equipment.tonnage_range_min }}T - {{ $mfg.equipment.tonnage_range_max }}T</span>
-      </div>
-      {{ end }}
-      {{ range $products.products }}
-      {{ if .material_grades }}
-      <div class="spec-item">
-        <span class="spec-label">{{ .material_family }} Grades</span>
-        <span class="spec-value">{{ delimit .material_grades ", " }}</span>
-      </div>
-      {{ end }}
-      {{ end }}
+      <div class="spec-item"><span class="spec-label">CAD and drawing</span><span class="spec-value">Current model, drawing revision and datum scheme</span></div>
+      <div class="spec-item"><span class="spec-label">Material</span><span class="spec-value">Target grade, performance needs and permitted alternatives</span></div>
+      <div class="spec-item"><span class="spec-label">Critical requirements</span><span class="spec-value">Functional, dimensional, cosmetic and regulatory criteria</span></div>
+      <div class="spec-item"><span class="spec-label">Inspection</span><span class="spec-value">Method, sampling, acceptance records and uncertainty treatment</span></div>
+      <div class="spec-item"><span class="spec-label">Volume</span><span class="spec-value">Launch quantity, annual demand and ramp assumptions</span></div>
+      <div class="spec-item"><span class="spec-label">Documentation</span><span class="spec-value">Material, process, inspection and change records required</span></div>
     </div>
   </div>
 </section>

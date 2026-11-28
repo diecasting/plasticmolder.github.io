@@ -1,24 +1,14 @@
-{{- /* sections/certifications.html — Quality & Certifications
-   Data: certifications.toml */ -}}
-{{- $lang := .Page.Language.Lang -}}
-{{- $certs := hugo.Data.schema.certifications -}}
-{{- $note := index (index $certs $lang) "note" -}}
 <section class="section section-certifications" id="certifications">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">Quality Assurance</span>
-      <h2 class="section-title">Quality &amp; Certifications</h2>
-      {{ with $note }}<p class="section-description">{{ . }}</p>{{ end }}
+      <span class="eyebrow">Quality Review</span>
+      <h2 class="section-title">Quality Evidence to Discuss</h2>
+      <p class="section-description">Confirm the exact standard, holder, facility, scope, issue date and validity before relying on any certification or quality-system statement.</p>
     </div>
     <div class="certs-grid">
-      {{ range $certs.certifications }}
-      {{- $certText := index (index $certs $lang) .id -}}
-      <div class="cert-card">
-        <h3>{{ .code }}</h3>
-        <p>{{ $certText.description }}</p>
-        {{ with .url }}<a href="{{ . }}" class="cert-link" target="_blank" rel="noopener">Official Standard</a>{{ end }}
-      </div>
-      {{ end }}
+      <div class="cert-card"><h3>Certification scope</h3><p>Request the complete certificate and verify the named legal entity and facility.</p></div>
+      <div class="cert-card"><h3>Inspection plan</h3><p>Define the accepted measurement method, sampling basis and reporting format.</p></div>
+      <div class="cert-card"><h3>Traceability</h3><p>Agree lot identification, material records and retention expectations.</p></div>
     </div>
   </div>
 </section>

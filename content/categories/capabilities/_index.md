@@ -1,49 +1,52 @@
 ---
-title: "Plastic Injection Molding Capabilities"
-description: "Our molding capabilities span cleanroom and high-volume production, rapid tooling, thin-wall molding, and integrated assembly and secondary operations — supported by in-house tooling and quality systems."
+title: "Capabilities: Buyer Requirements and Project Review Guide"
+description: "Review project requirements for Capabilities, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
-    - "injection molding capabilities"
-    - "cleanroom molding"
-    - "high volume production molding"
-    - "rapid tooling"
-    - "thin wall molding"
-translationKey: "hub-capabilities"
-hero_subtitle: "One facility for prototype through high volume — tooling, molding, and secondary operations under one roof in Dongguan."
-image: "images/plastic-injection-molding-factory.webp"
-grid_title: "Production Capabilities"
-grid_intro: "Each capability is delivered with the documentation and process control the program volume and market require."
-hero_secondary_url: "/en/plastic-injection-molding/"
-hero_secondary_text: "View All Services"
-rfq_heading: "Request a Quote for Your Program"
-rfq_intro: "Tell us the volume, tolerance, and any special process needs. We will propose a capability mix and return a quote within 24 hours."
+    - "Capabilities"
+translationKey: "categories-capabilities"
+layout: "landing"
+sections:
+    - "hero"
+    - "faq"
+    - "rfq"
+
+rfq_intro: "Share the drawing, material, expected volume, quality expectations and timing so the project requirements can be reviewed on a documented basis."
+categories:
+    - "capabilities"
 schema:
   faq:
-    - question: "What production capabilities does your facility offer?"
-      answer: "We provide cleanroom injection molding, high-volume multi-cavity production, rapid and bridge tooling, thin-wall molding, and integrated assembly and secondary operations. Tooling is built and maintained in-house so lead time and quality stay controlled."
-    - question: "Can you scale from prototype to high volume in one place?"
-      answer: "Yes. The same plant runs prototype and bridge tooling, then transitions to hardened steel multi-cavity production. Because tooling and molding share a building, the critical path from design release to first article is compressed."
-    - question: "Do you support cleanroom and regulated production?"
-      answer: "We operate cleanroom-compatible molding for medical and high-purity programs, with process control, material traceability, and validation aligned to ISO 13485 and customer-specific requirements."
+    - question: "What information should a buyer prepare for the Capabilities review?"
+      answer: "Prepare the current drawing or performance requirement, target material, expected volume, application environment, critical requirements and desired timing."
+    - question: "Which quality questions should be agreed before a quotation?"
+      answer: "Agree the inspection criteria, measurement method, sample or first-article expectations, lot records, change control and any regulatory documentation required for the project."
+    - question: "How should quotations be compared?"
+      answer: "Compare quotations using the same drawing revision, material, volume, quality requirements, tooling assumptions, packaging and delivery responsibilities."
 ---
 
-## Capability Is How Promises Become Repeatable
+## Project Review Guide
 
-Specifications on a website are commitments about what can actually be delivered. A 50-ton to 800-ton press range, closed-loop control, and in-house tooling are not decorations — together they are what let a program hold tolerance across every shipment for the life of the contract.
+This topic should be reviewed through the project requirements rather than through a general service claim. Begin with the part, application, material, expected volume and acceptance criteria.
 
-The capability pages below describe how each process is run and where it creates value.
+## Prepare the Technical Inputs
 
-## Capability Areas
+Provide the current drawing or performance requirement, material constraints, critical characteristics and any inspection expectations. Confirm which decisions remain open before requesting a quotation.
 
-- **Assembly & Secondary Operations** — welding, printing, and assembly that can lower landed cost versus multiple suppliers. See [assembly and secondary operations](/en/assembly-secondary-operations/).
-- **Cleanroom Molding** — controlled-environment production for medical and high-purity parts. See [cleanroom injection molding](/en/cleanroom-injection-molding/).
-- **High-Volume Production** — multi-cavity runs with SPC and cavity-pressure monitoring. See [high-volume production molding](/en/high-volume-production-molding/).
-- **Rapid Tooling** — fast bridge and prototype tooling to validate form, fit, and function. See [rapid tooling](/en/rapid-tooling/).
-- **Thin-Wall Molding** — cycle-time and material savings for packaging and electronics. See [thin-wall injection molding](/en/thin-wall-injection-molding/).
+## Review Tooling and Manufacturing Questions
 
-Related precision capabilities include [precision injection molding](/en/precision-injection-molding/), [plastic injection mold tooling](/en/plastic-injection-mold-tooling/), and [precision plastic components](/en/precision-plastic-components/).
+Clarify tool ownership, change control, required evidence and responsibility for each development or production step. Where information is not available, record it as an open project question rather than an assumed capability.
 
-## From Capability to Program
+## Submit an Inquiry
 
-Every capability is backed by the same quality system: incoming material verification, first-article inspection, in-process SPC, and final audit against the approved drawing. That is what turns a list of capabilities into a supply relationship you can plan around.
+Use the RFQ form to provide the drawing, volume, quality expectations and timing so the project can be reviewed on a documented basis.
+## Project Review Checklist
 
-Browse our [materials](/en/categories/materials/) and [applications](/en/categories/applications/), or [request a quote](/en/#rfq) to scope your program.
+- Confirm the current drawing and revision.
+- Define the target material or performance requirement.
+- Record CTQs, cosmetic limits and acceptance methods.
+- Define expected volume, ramp and packaging requirements.
+- Clarify tooling ownership and change control.
+- Request project-specific quality and inspection evidence.
+
+## Related Project Guidance
+
+Review the [OEM plastic parts supplier guide](/en/oem-plastic-parts-manufacturer/) and [precision plastic components guide](/en/precision-plastic-components/) for additional evaluation questions. Return to the [homepage](/en/) for the project guidance index.

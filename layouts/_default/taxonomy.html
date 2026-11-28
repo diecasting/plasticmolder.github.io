@@ -17,7 +17,7 @@
 
   <section class="section section-grid">
     <div class="container">
-      <h2 class="section-title">{{ .Params.grid_title | default (printf "%s We Support" .Title) }}</h2>
+      <h2 class="section-title">{{ .Params.grid_title | default (printf "%s: Related Guidance" .Title) }}</h2>
       {{ with .Params.grid_intro }}<p class="section-description">{{ . }}</p>{{ end }}
       <div class="services-grid">
         {{- $pages := .Pages -}}

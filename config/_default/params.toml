@@ -3,14 +3,14 @@
 # ==========================================================================
 
 # SEO defaults (must be before any [section] header)
-description = "PlasticMolder — professional plastic injection molding manufacturer in China. Custom injection molding, precision mold manufacturing, prototyping and OEM plastic parts production for global industries."
-keywords = ["Plastic Injection Molding Manufacturer China", "Custom Plastic Injection Molding", "Plastic Injection Mold Manufacturer", "OEM Plastic Parts Manufacturer"]
+description = "PlasticMolder buyer guidance for plastic injection molding requirements, project inputs, supplier evaluation and RFQ preparation."
+keywords = ["Plastic Injection Molding", "OEM Plastic Parts", "Precision Plastic Components", "Project Requirements"]
 
-# Main WordPress site (canonical brand site)
+# Main canonical brand site
 mainSite = "https://plasticmolder.com/"
 
 [Author]
-  name = "PlasticMolder — 东莞鑫沛模具有限公司"
+  name = "PlasticMolder"
   email = "vincent@plasticmolder.com"
 
 # Contact information (used in footer and schema)
@@ -18,7 +18,7 @@ mainSite = "https://plasticmolder.com/"
   email = "vincent@plasticmolder.com"
   salesEmail = "sales@plasticmolder.com"
   phone = ""
-  address = "东莞市大岭山镇官陂街238号之二101室"
+  address = ""
   formspree = "https://formspree.io/f/xwvgzljg"
 
 # Social media (used in schema sameAs)
@@ -43,5 +43,5 @@ mainSite = "https://plasticmolder.com/"
 
 # Footer configuration
 [footer]
-  copyright = "PlasticMolder — 东莞鑫沛模具有限公司. All rights reserved."
+  copyright = "PlasticMolder"
   showLegalLinks = true

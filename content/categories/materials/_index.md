@@ -1,50 +1,52 @@
 ---
-title: "Plastic Injection Molding Materials & Resin Selection"
-description: "Choose the right thermoplastic for your molded components. Explore ABS, Nylon (PA6/PA66), PEEK, Polycarbonate, Polypropylene, and TPU injection molding with material properties and sourcing guidance from a China-based molder."
+title: "Materials: Buyer Requirements and Project Review Guide"
+description: "Review project requirements for Materials, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
-    - "injection molding materials"
-    - "plastic resin selection guide"
-    - "engineering thermoplastics molding"
-    - "ABS Nylon PEEK PC PP TPU molding"
-    - "material selection for injection molding"
-translationKey: "hub-materials"
-hero_subtitle: "Match the resin to the application — mechanical, thermal, chemical, and regulatory requirements backed by molding expertise."
-image: "images/plastic-injection-molding-factory.webp"
-grid_title: "Resin-Specific Molding Capabilities"
-grid_intro: "Each material family is molded on presses tuned to its melt behavior, with drying, coloring, and validation matched to grade."
-hero_secondary_url: "/en/categories/capabilities/"
-hero_secondary_text: "Explore Manufacturing Capabilities"
-rfq_heading: "Request a Quote for Your Material"
-rfq_intro: "Tell us the resin, grade, and quantity. Our engineering team will confirm moldability and return a quote within 24 hours."
+    - "Materials"
+translationKey: "categories-materials"
+layout: "landing"
+sections:
+    - "hero"
+    - "faq"
+    - "rfq"
+
+rfq_intro: "Share the drawing, material, expected volume, quality expectations and timing so the project requirements can be reviewed on a documented basis."
+categories:
+    - "materials"
 schema:
   faq:
-    - question: "How do I choose the right plastic for injection molding?"
-      answer: "Start from the functional requirements — temperature, chemical exposure, stiffness, impact, and any regulatory standard such as flame retardance or food contact. Then match a resin family: ABS and PC for generalhousing and electronics, Nylon for wear and heat, PEEK for extreme temperature and chemical resistance, PP for chemical and fatigue resistance, and TPU for soft-touch sealing. We qualify the exact grade during DFM."
-    - question: "Do you mold reinforced and flame-retardant grades?"
-      answer: "Yes. We routinely mold glass-filled nylons, flame-retardant PC and PEEK, and other specialty engineering grades, with drying and process control matched to the material so fill, warp, and cosmetic results stay predictable."
-    - question: "Can you advise on material substitution to reduce cost?"
-      answer: "Where performance allows, we propose validated substitutions — for example a filled PP where a more expensive resin is not required — and document the change so your compliance and quality teams can review it before production."
+    - question: "What information should a buyer prepare for the Materials review?"
+      answer: "Prepare the current drawing or performance requirement, target material, expected volume, application environment, critical requirements and desired timing."
+    - question: "Which quality questions should be agreed before a quotation?"
+      answer: "Agree the inspection criteria, measurement method, sample or first-article expectations, lot records, change control and any regulatory documentation required for the project."
+    - question: "How should quotations be compared?"
+      answer: "Compare quotations using the same drawing revision, material, volume, quality requirements, tooling assumptions, packaging and delivery responsibilities."
 ---
 
-## Material Selection Drives the Whole Program
+## Project Review Guide
 
-Material choice sets the cost, performance, and regulatory exposure of a molded part more than any other single decision. The resin determines which tool steel and gate design make sense, how the press must be dried and tempered, and which secondary operations are viable. Treating material selection as an afterthought is how programs end up with warp, brittle fracture, or a compliance gap discovered too late.
+This topic should be reviewed through the project requirements rather than through a general service claim. Begin with the part, application, material, expected volume and acceptance criteria.
 
-A disciplined molder qualifies the grade before steel is cut. That means confirming drying requirements, shear sensitivity, and shrinkage so the first articles match the drawing rather than requiring a tool rework cycle.
+## Prepare the Technical Inputs
 
-## The Resin Families We Mold
+Provide the current drawing or performance requirement, material constraints, critical characteristics and any inspection expectations. Confirm which decisions remain open before requesting a quotation.
 
-Each thermoplastic below is run as a dedicated, documented process rather than a generic setting:
+## Review Tooling and Manufacturing Questions
 
-- **ABS** — impact resistance and surface quality for enclosures and consumer products. See [ABS injection molding](/en/abs-injection-molding/).
-- **Nylon (PA6 / PA66)** — strength, wear, and heat resistance for connectors, clips, and structural parts. See [Nylon injection molding](/en/nylon-injection-molding/).
-- **PEEK** — high-temperature, chemical-resistant, and biocompatible components. See [PEEK injection molding](/en/peek-injection-molding/).
-- **Polycarbonate (PC)** — optical clarity and impact for housings and lenses. See [Polycarbonate injection molding](/en/polycarbonate-injection-molding/).
-- **Polypropylene (PP)** — chemical and fatigue resistance for living hinges and containers. See [Polypropylene injection molding](/en/polypropylene-injection-molding/).
-- **TPU** — soft-touch, sealing, and abrasion resistance. See [TPU injection molding](/en/tpu-injection-molding/).
+Clarify tool ownership, change control, required evidence and responsibility for each development or production step. Where information is not available, record it as an open project question rather than an assumed capability.
 
-## How We De-Risk Material Decisions
+## Submit an Inquiry
 
-Selection is matched to function, environment, and regulation, and the chosen grade is qualified from the first lot. For flame-retardant, glass-filled, or heat-stabilized applications, the documentation your compliance team needs is maintained from trial through production. When a lower-cost resin can meet the requirement, we propose and validate the substitution so you can review it before committing.
+Use the RFQ form to provide the drawing, volume, quality expectations and timing so the project can be reviewed on a documented basis.
+## Project Review Checklist
 
-Explore our full [injection molding capabilities](/en/categories/capabilities/) or [request a quote](/en/#rfq) with your material and volume.
+- Confirm the current drawing and revision.
+- Define the target material or performance requirement.
+- Record CTQs, cosmetic limits and acceptance methods.
+- Define expected volume, ramp and packaging requirements.
+- Clarify tooling ownership and change control.
+- Request project-specific quality and inspection evidence.
+
+## Related Project Guidance
+
+Review the [OEM plastic parts supplier guide](/en/oem-plastic-parts-manufacturer/) and [precision plastic components guide](/en/precision-plastic-components/) for additional evaluation questions. Return to the [homepage](/en/) for the project guidance index.

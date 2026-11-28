@@ -1,73 +1,15 @@
-{{- /* sections/services.html — Service cards grid (homepage) */ -}}
-{{- $lang := .Page.Language.Lang -}}
-{{- $svc := hugo.Data.schema.services -}}
-{{- $svcLocalized := index $svc $lang -}}
-{{- $featured := slice "plastic-injection-molding" "plastic-injection-mold-manufacturing" "prototype-injection-molding" "custom-plastic-parts-manufacturer" "oem-plastic-parts-manufacturer" "precision-plastic-components" "automotive-injection-molding" "medical-plastic-injection-molding" "overmolding" "insert-molding" "two-shot-injection-molding" "precision-injection-molding" "plastic-injection-mold-tooling" "industrial-plastic-injection-molding" "consumer-electronics-injection-molding" "custom-plastic-injection-molding" "plastic-injection-molding-services" "precision-medical-molding" -}}
-{{- $imgs := dict
-  "plastic-injection-molding" "images/plastic-injection-molding-factory.webp"
-  "plastic-injection-mold-manufacturing" "images/custom-plastic-parts-manufacturing.webp"
-  "prototype-injection-molding" "images/medical-grade-plastic-parts.webp"
-  "custom-plastic-parts-manufacturer" "images/ev-battery-plastic-components.webp"
-  "oem-plastic-parts-manufacturer" "images/plastic-injection-molding-factory.webp"
-  "precision-plastic-components" "images/custom-plastic-parts-manufacturing.webp"
-  "automotive-injection-molding" "images/ev-battery-plastic-components.webp"
-  "medical-plastic-injection-molding" "images/medical-grade-plastic-parts.webp"
-  "overmolding" "images/custom-plastic-parts-manufacturing.webp"
-  "insert-molding" "images/custom-plastic-parts-manufacturing.webp"
-  "two-shot-injection-molding" "images/custom-plastic-parts-manufacturing.webp"
-  "precision-injection-molding" "images/custom-plastic-parts-manufacturing.webp"
-  "plastic-injection-mold-tooling" "images/custom-plastic-parts-manufacturing.webp"
-  "industrial-plastic-injection-molding" "images/plastic-injection-molding-factory.webp"
-  "consumer-electronics-injection-molding" "images/plastic-injection-molding-factory.webp"
-  "custom-plastic-injection-molding" "images/custom-plastic-parts-manufacturing.webp"
-  "plastic-injection-molding-services" "images/plastic-injection-molding-factory.webp"
-  "precision-medical-molding" "images/medical-grade-plastic-parts.webp"
--}}
-{{- $alts := dict
-  "plastic-injection-molding" "Custom plastic injection molding factory producing OEM plastic parts in Dongguan, China"
-  "plastic-injection-mold-manufacturing" "Precision plastic injection molds manufactured in-house for production tooling"
-  "prototype-injection-molding" "Prototype injection molded plastic parts for product development and validation"
-  "custom-plastic-parts-manufacturer" "Custom plastic parts manufactured for EV and industrial OEM customers"
-  "oem-plastic-parts-manufacturer" "OEM plastic parts production on injection molding lines from 50T to 800T"
-  "precision-plastic-components" "Precision plastic components for electronics and industrial applications"
-  "automotive-injection-molding" "Automotive injection molded connectors, housings, and EV components in Dongguan, China"
-  "medical-plastic-injection-molding" "Medical-grade plastic injection molded components under ISO 13485-controlled processes"
-  "overmolding" "Overmolded components with soft-touch TPE grips bonded to rigid substrates"
-  "insert-molding" "Insert molded components with encapsulated threaded inserts and contacts"
-  "two-shot-injection-molding" "Two-shot molded hard-soft and multi-color components in a single cycle"
-  "precision-injection-molding" "Precision injection molded components holding tight tolerances with CMM verification"
-  "plastic-injection-mold-tooling" "Injection mold tooling designed and built for prototype to production"
-  "industrial-plastic-injection-molding" "Industrial injection molded housings and brackets for harsh environments"
-  "consumer-electronics-injection-molding" "Consumer electronics enclosures and connectors molded to tight tolerances"
-  "custom-plastic-injection-molding" "Custom plastic injection molded components produced to your drawing in Dongguan, China"
-  "plastic-injection-molding-services" "End-to-end plastic injection molding services from tooling to finished, inspected parts"
-  "precision-medical-molding" "Medical-grade precision plastic components molded under cleanroom-compatible processes"
--}}
 <section class="section section-services" id="services">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">What We Do</span>
-      <h2 class="section-title">Injection Molding &amp; Mold Manufacturing Services</h2>
-      <p class="section-description">From prototype to high-volume production, we deliver precision plastic components and the tooling behind them.</p>
+      <span class="eyebrow">Project Guidance</span>
+      <h2 class="section-title">Review by Topic</h2>
+      <p class="section-description">Use these buyer guides to prepare a consistent technical and commercial inquiry.</p>
     </div>
     <div class="services-grid">
-      {{ range $featured }}
-      {{- $id := . -}}
-      {{- $meta := index $svcLocalized $id -}}
-      {{- $url := printf "/en/%s/" $id -}}
-      <article class="service-card">
-        <a class="service-media" href="{{ $url }}" aria-label="{{ $meta.name }}">
-          <img src="{{ index $imgs $id | absURL }}" alt="{{ index $alts $id }}" loading="lazy" decoding="async" width="600" height="375">
-        </a>
-        <div class="service-body">
-          <h3><a href="{{ $url }}">{{ $meta.name }}</a></h3>
-          <p>{{ $meta.description }}</p>
-          <a class="service-link" href="{{ $url }}">Learn More
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-        </div>
-      </article>
-      {{ end }}
+      <article class="service-card"><div class="service-body"><h3><a href="/en/oem-plastic-parts-manufacturer/">OEM project qualification</a></h3><p>Program inputs, supplier scope, tooling ownership and quality evidence.</p></div></article>
+      <article class="service-card"><div class="service-body"><h3><a href="/en/precision-plastic-components/">Precision component requirements</a></h3><p>Drawing, datum, inspection and project-specific dimensional questions.</p></div></article>
+      <article class="service-card"><div class="service-body"><h3><a href="/en/plastic-injection-mold-manufacturing/">Tooling project planning</a></h3><p>Tool ownership, change control, tryout and acceptance planning.</p></div></article>
+      <article class="service-card"><div class="service-body"><h3><a href="/en/plastic-injection-molding/">Injection molding requirements</a></h3><p>Material, geometry, quality and RFQ preparation questions.</p></div></article>
     </div>
   </div>
 </section>

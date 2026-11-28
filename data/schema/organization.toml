@@ -1,85 +1,28 @@
-# ==========================================================================
-# organization.toml — PlasticMolder Organization Identity
-# ==========================================================================
-
-# --- Language-neutral fields ---
-
 [identity]
-legal_name = "东莞鑫沛模具有限公司"
 url = "https://plasticmolder.com/"
 logo = "https://plasticmolder.com/favicon.svg"
-images = [
-  "images/plastic-injection-molding-factory.webp"
-]
-founding_date = "2005"
-address_street = "东莞市大岭山镇官陂街238号之二101室"
-address_locality = "东莞市"
-address_region = "广东省"
-address_postal = "523000"
-address_country = "CN"
-contact_email = "vincent@plasticmolder.com"
-sales_email = "sales@plasticmolder.com"
-area_served = [
-  "Worldwide",
-  "China",
-  "North America",
-  "Europe",
-  "Southeast Asia"
-]
-
-# --- Localized fields ---
-
 [en]
 name = "PlasticMolder"
-site_title = "Plastic Injection Molding & Custom Plastic Parts | PlasticMolder"
-description = "PlasticMolder provides custom plastic injection molding, precision mold manufacturing, prototyping and OEM plastic parts manufacturing services."
-slogan = "Precision Plastic Injection Molding Solutions for Global Manufacturers"
-keywords = [
-  "Plastic Injection Molding Manufacturer China",
-  "Custom Plastic Injection Molding",
-  "Plastic Mold Manufacturer"
-]
-
+site_title = "PlasticMolder | Plastic Injection Molding Project Guides"
+description = "Buyer guidance for plastic injection molding requirements, project inputs, supplier evaluation and RFQ preparation."
+slogan = "Practical project guidance for plastic injection molding requirements."
 [de]
 name = "PlasticMolder"
-site_title = "Kunststoff-Spritzguss Hersteller China | Hersteller für kundenspezifische Kunststoffteile"
-description = "PlasticMolder bietet kundenspezifischen Kunststoff-Spritzguss, präzisen Werkzeugbau, Prototyping und die Fertigung von OEM-Kunststoffteilen."
-slogan = "Präzise Kunststoff-Spritzgusslösungen für globale Hersteller"
-keywords = [
-  "Kunststoff-Spritzguss Hersteller China",
-  "Kundenspezifischer Kunststoff-Spritzguss",
-  "Kunststoffwerkzeug-Hersteller"
-]
-
+site_title = "PlasticMolder | Leitfäden für Kunststoff-Spritzgussprojekte"
+description = "Leitfäden zu Anforderungen, Projektdaten, Lieferantenbewertung und Angebotsvorbereitung für Kunststoff-Spritzgussprojekte."
+slogan = "Praktische Projektinformationen für Kunststoff-Spritzgussanforderungen."
 [ja]
 name = "PlasticMolder"
-site_title = "中国のプラスチック射出成形メーカー | カスタムプラスチック部品メーカー"
-description = "PlasticMolderは、カスタム射出成形、精密金型製作、試作、OEMプラスチック部品製造サービスを提供しています。"
-slogan = "グローバルメーカー向けの精密プラスチック射出成形ソリューション"
-keywords = [
-  "中国のプラスチック射出成形メーカー",
-  "カスタムプラスチック射出成形",
-  "プラスチック金型メーカー"
-]
-
+site_title = "PlasticMolder | プラスチック射出成形プロジェクトガイド"
+description = "プラスチック射出成形の要件、プロジェクト情報、サプライヤー評価、見積準備に関するバイヤー向けガイド。"
+slogan = "プラスチック射出成形要件のための実務的なプロジェクトガイダンス。"
 [fr]
 name = "PlasticMolder"
-site_title = "Fabricant de moulage par injection plastique en Chine | Fabricant de pièces plastiques sur mesure"
-description = "PlasticMolder propose un moulage par injection plastique sur mesure, la fabrication de moules de précision, le prototypage et la fabrication de pièces plastiques OEM."
-slogan = "Solutions de moulage par injection plastique de précision pour les fabricants du monde entier"
-keywords = [
-  "Fabricant de moulage par injection plastique en Chine",
-  "Moulage par injection plastique sur mesure",
-  "Fabricant de moules plastiques"
-]
-
+site_title = "PlasticMolder | Guides de projets de moulage par injection"
+description = "Guides pour définir les exigences, les données projet, l'évaluation fournisseur et la préparation d'une demande de prix."
+slogan = "Des conseils pratiques pour les exigences de moulage par injection plastique."
 [es]
 name = "PlasticMolder"
-site_title = "Fabricante de moldeo por inyección de plástico en China | Fabricante de piezas plásticas personalizadas"
-description = "PlasticMolder ofrece moldeo por inyección de plástico personalizado, fabricación de moldes de precisión, prototipado y fabricación de piezas plásticas OEM."
-slogan = "Soluciones de moldeo por inyección de plástico de precisión para fabricantes globales"
-keywords = [
-  "Fabricante de moldeo por inyección de plástico en China",
-  "Moldeo por inyección de plástico personalizado",
-  "Fabricante de moldes de plástico"
-]
+site_title = "PlasticMolder | Guías para proyectos de moldeo por inyección"
+description = "Guías para definir requisitos, datos del proyecto, evaluación de proveedores y preparación de solicitudes de cotización."
+slogan = "Orientación práctica para requisitos de moldeo por inyección de plástico."

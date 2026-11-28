@@ -1,17 +1,4 @@
-{{- /* capability_table shortcode — Renders a capability table from data
-   Usage:
-   {{< capability_table
-     header="Capability,Specification,Tolerance"
-     row1="CNC Machining,5-axis,±0.01mm"
-     row2="Surface Finish,Polishing,Ra 0.4"
-   >}}
-
-   Or with inner content (markdown table):
-   {{< capability_table >}}
-   | Capability | Specification | Tolerance |
-   |------------|---------------|----------|
-   | CNC        | 5-axis        | ±0.01mm  |
-   {{< /capability_table >}} */ -}}
+{{- /* capability_table shortcode — compatibility wrapper for general project-requirement tables. */ -}}
 {{- $params := .Params -}}
 {{- $header := index $params "header" -}}
 

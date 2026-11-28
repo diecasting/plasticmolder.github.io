@@ -1,47 +1,52 @@
 ---
-title: "Plastic Injection Molding Applications"
-description: "Explore injection-molded application components — enclosures and housings, EV and battery parts, medical device components, connectors and terminals, and precision gears and bushings — with process and quality guidance."
+title: "Applications: Buyer Requirements and Project Review Guide"
+description: "Review project requirements for Applications, including material, tooling, quality-document expectations and supplier-evaluation questions."
 keywords:
-    - "injection molded applications"
-    - "plastic enclosures and housings"
-    - "EV battery plastic components"
-    - "medical device molded components"
-    - "plastic connectors and gears"
-translationKey: "hub-applications"
-hero_subtitle: "From precision connectors to battery modules — application-specific molding with the controls each part demands."
-image: "images/custom-plastic-parts-manufacturing.webp"
-grid_title: "Application Components We Mold"
-grid_intro: "Every application carries its own failure mode. Process controls are tuned to the requirement rather than applied generically."
-hero_secondary_url: "/en/categories/industries/"
-hero_secondary_text: "Browse by Industry"
-rfq_heading: "Request a Quote for Your Application"
-rfq_intro: "Share the application, environment, and tolerances. We will recommend a resin and process path and return a quote within 24 hours."
+    - "Applications"
+translationKey: "categories-applications"
+layout: "landing"
+sections:
+    - "hero"
+    - "faq"
+    - "rfq"
+
+rfq_intro: "Share the drawing, material, expected volume, quality expectations and timing so the project requirements can be reviewed on a documented basis."
+categories:
+    - "applications"
 schema:
   faq:
-    - question: "Which molded components do you support across applications?"
-      answer: "We mold enclosures and housings, EV and battery plastic components, medical device components, connectors and terminals, and precision gears and bushings. Each program is set up with the inspection and documentation level the application requires."
-    - question: "How do you handle high-reliability applications like EV and medical?"
-      answer: "For EV and battery parts we use flame-retardant, thermally stable resins under controlled process discipline with lot-level traceability. For medical components we run under ISO 13485-controlled, cleanroom-compatible processes with full material traceability and validation."
-    - question: "Can one supplier cover both prototype and production volumes?"
-      answer: "Yes. The same facility supports prototype tooling, bridge production, and multi-cavity high-volume runs, so the part you validate transitions into production without re-qualifying a new vendor."
+    - question: "What information should a buyer prepare for the Applications review?"
+      answer: "Prepare the current drawing or performance requirement, target material, expected volume, application environment, critical requirements and desired timing."
+    - question: "Which quality questions should be agreed before a quotation?"
+      answer: "Agree the inspection criteria, measurement method, sample or first-article expectations, lot records, change control and any regulatory documentation required for the project."
+    - question: "How should quotations be compared?"
+      answer: "Compare quotations using the same drawing revision, material, volume, quality requirements, tooling assumptions, packaging and delivery responsibilities."
 ---
 
-## Application Determines the Process
+## Project Review Guide
 
-A plastic part is never molded in isolation — it is molded for a job. An enclosure must look right and seal; a connector must hold tolerance and insulate; a battery component must not fail under thermal load. The application decides which resin, which press tonnage, and which inspection regime actually matter.
+This topic should be reviewed through the project requirements rather than through a general service claim. Begin with the part, application, material, expected volume and acceptance criteria.
 
-That is why our application pages describe failure modes, not just features. Understanding where a part fails is what lets process controls prevent it.
+## Prepare the Technical Inputs
 
-## Application Verticals
+Provide the current drawing or performance requirement, material constraints, critical characteristics and any inspection expectations. Confirm which decisions remain open before requesting a quotation.
 
-- **Enclosures & Housings** — cosmetic and sealed shells for electronics and industrial equipment. See [enclosures and housings molding](/en/enclosures-housings-molding/).
-- **EV & Battery Components** — flame-retardant, traceable parts for charging and storage. See [EV and battery plastic components](/en/ev-battery-components-molding/).
-- **Medical Device Components** — ISO 13485-controlled, cleanroom-compatible molding. See [medical device components molding](/en/medical-device-components-molding/).
-- **Connectors & Terminals** — dimensional precision and electrical insulation. See [plastic connectors and terminals](/en/plastic-connectors-molding/).
-- **Gears & Bushings** — wear resistance and geometric accuracy. See [plastic gears and bushings molding](/en/plastic-gears-bushings-molding/).
+## Review Tooling and Manufacturing Questions
 
-## Building the Right Program
+Clarify tool ownership, change control, required evidence and responsibility for each development or production step. Where information is not available, record it as an open project question rather than an assumed capability.
 
-Each application is scoped from the same disciplined path: design for manufacturability, tool validation, resin qualification, controlled molding, and verified shipment. For regulated fields, the records your audit team needs are generated as the parts are made, not reconstructed afterward.
+## Submit an Inquiry
 
-Review our [manufacturing capabilities](/en/categories/capabilities/) or [request a quote](/en/#rfq) for your specific application.
+Use the RFQ form to provide the drawing, volume, quality expectations and timing so the project can be reviewed on a documented basis.
+## Project Review Checklist
+
+- Confirm the current drawing and revision.
+- Define the target material or performance requirement.
+- Record CTQs, cosmetic limits and acceptance methods.
+- Define expected volume, ramp and packaging requirements.
+- Clarify tooling ownership and change control.
+- Request project-specific quality and inspection evidence.
+
+## Related Project Guidance
+
+Review the [OEM plastic parts supplier guide](/en/oem-plastic-parts-manufacturer/) and [precision plastic components guide](/en/precision-plastic-components/) for additional evaluation questions. Return to the [homepage](/en/) for the project guidance index.

@@ -6,48 +6,48 @@
   languageCode = "en-US"
   label = "English"
   weight = 1
-  title = "PlasticMolder — Plastic Injection Molding Manufacturer China"
+  title = "PlasticMolder — Plastic Injection Molding Project Guides"
 
   [en.params]
     locale = "en_US"
-    description = "PlasticMolder is a professional plastic injection molding manufacturer in Dongguan, China providing custom injection molding, mold making, prototyping and OEM plastic parts manufacturing services worldwide."
+    description = "Buyer guidance for plastic injection molding requirements, project inputs, supplier evaluation and RFQ preparation."
 
 [de]
   languageCode = "de-DE"
   label = "Deutsch"
   weight = 2
-  title = "PlasticMolder — Kunststoff-Spritzguss Hersteller aus China"
+  title = "PlasticMolder — Leitfäden für Kunststoff-Spritzgussprojekte"
 
   [de.params]
     locale = "de_DE"
-    description = "PlasticMolder ist ein professioneller Hersteller für Kunststoff-Spritzguss in Dongguan, China: kundenspezifischer Spritzguss, Werkzeugbau, Prototyping und OEM-Kunststoffteile weltweit."
+    description = "Leitfäden zu Anforderungen, Projektdaten, Lieferantenbewertung und Angebotsvorbereitung für Kunststoff-Spritzgussprojekte."
 
 [ja]
   languageCode = "ja-JP"
   label = "日本語"
   weight = 3
-  title = "PlasticMolder — 中国のプラスチック射出成形メーカー"
+  title = "PlasticMolder — プラスチック射出成形プロジェクトガイド"
 
   [ja.params]
     locale = "ja_JP"
-    description = "PlasticMolderは中国・東莞のプラスチック射出成形メーカーです。カスタム射出成形、金型製作、試作、OEMプラスチック部品製造を世界中に提供しています。"
+    description = "プラスチック射出成形の要件、プロジェクト情報、サプライヤー評価、見積準備に関するバイヤー向けガイド。"
 
 [fr]
   languageCode = "fr-FR"
   label = "Français"
   weight = 4
-  title = "PlasticMolder — Fabricant de moulage par injection plastique en Chine"
+  title = "PlasticMolder — Guides de projets de moulage par injection"
 
   [fr.params]
     locale = "fr_FR"
-    description = "PlasticMolder est un fabricant professionnel de moulage par injection plastique à Dongguan, Chine : moulage sur mesure, fabrication de moules, prototypage et pièces plastiques OEM dans le monde entier."
+    description = "Guides pour définir les exigences, les données projet, l'évaluation fournisseur et la préparation d'une demande de prix."
 
 [es]
   languageCode = "es-ES"
   label = "Español"
   weight = 5
-  title = "PlasticMolder — Fabricante de moldeo por inyección de plástico en China"
+  title = "PlasticMolder — Guías para proyectos de moldeo por inyección"
 
   [es.params]
     locale = "es_ES"
-    description = "PlasticMolder es un fabricante profesional de moldeo por inyección de plástico en Dongguan, China: moldeo por inyección personalizado, fabricación de moldes, prototipado y piezas plásticas OEM en todo el mundo."
+    description = "Guías para definir requisitos, datos del proyecto, evaluación de proveedores y preparación de solicitudes de cotización."
