@@ -1,6 +1,6 @@
 {{- /* head.html — Document head with SEO meta and GEO Schema rendering */ -}}
 {{- $languageName := .Site.Language.LanguageName | default .Site.Language.Lang -}}
-{{- $languageCode := index (dict "English" "en-US" "Deutsch" "de-DE" "日本語" "ja-JP" "Français" "fr-FR" "Español" "es-ES") $languageName -}}
+{{- $ogLocale := index (dict "English" "en_US" "Deutsch" "de_DE" "日本語" "ja_JP" "Français" "fr_FR" "Español" "es_ES") $languageName -}}
 {{- $pageTitle := .Title -}}
 {{- if eq .Kind "taxonomy" -}}
   {{- $pageTitle = printf "%s in %s" .Title $languageName -}}
@@ -27,7 +27,7 @@
 {{- else -}}
 <meta name="robots" content="index,follow">
 {{- end -}}
-<meta property="og:locale" content="{{ $languageCode | replace "-" "_" }}">
+<meta property="og:locale" content="{{ $ogLocale }}">
 
 <!-- hreflang alternates -->
 {{ if .IsTranslated -}}
