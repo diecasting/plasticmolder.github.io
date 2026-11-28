@@ -8,7 +8,9 @@
   "name": "{{ .Title | plainify | safeJS }}",
   {{ with .Description }}"description": "{{ . | safeJS }}",{{ end }}
   "url": "{{ .Permalink | safeJS }}",
-  {{ with .Site.Language.Params.locale }}"inLanguage": "{{ . | replace "_" "-" | safeJS }}",{{ end }}
+  {{- $languageName := .Site.Language.LanguageName | default .Site.Language.Lang -}}
+  {{- $inLanguage := index (dict "English" "en-US" "Deutsch" "de-DE" "日本語" "ja-JP" "Français" "fr-FR" "Español" "es-ES") $languageName -}}
+  {{ with $inLanguage }}"inLanguage": "{{ . | safeJS }}",{{ end }}
   "mainEntityOfPage": { "@type": "WebPage", "@id": "{{ .Permalink | safeJS }}" },
   {{ with .PublishDate }}"datePublished": "{{ .Format $iso8601 | safeJS }}",{{ end }}
   {{ with .Lastmod }}"dateModified": "{{ .Format $iso8601 | safeJS }}",{{ end }}

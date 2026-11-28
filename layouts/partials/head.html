@@ -1,6 +1,6 @@
 {{- /* head.html — Document head with SEO meta and GEO Schema rendering */ -}}
-{{- $languageCode := index (dict "en" "en-US" "de" "de-DE" "ja" "ja-JP" "fr" "fr-FR" "es" "es-ES") .Site.Language.Lang -}}
 {{- $languageName := .Site.Language.LanguageName | default .Site.Language.Lang -}}
+{{- $languageCode := index (dict "English" "en-US" "Deutsch" "de-DE" "日本語" "ja-JP" "Français" "fr-FR" "Español" "es-ES") $languageName -}}
 {{- $pageTitle := .Title -}}
 {{- if eq .Kind "taxonomy" -}}
   {{- $pageTitle = printf "%s in %s" .Title $languageName -}}
