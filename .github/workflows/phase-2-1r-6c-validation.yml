@@ -1,0 +1,81 @@
+name: Phase 2.1R.6C Temporary Validation
+
+on:
+  push:
+    branches:
+      - codex/phase-2-1r-6c-validation-20261128
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          fetch-depth: 0
+
+      - name: Setup Hugo
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: "0.163.3"
+          extended: true
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Prepare validation output
+        run: mkdir -p validation-artifacts
+
+      - name: Record build identity
+        run: |
+          git rev-parse HEAD | tee validation-artifacts/build-commit.txt
+          hugo version | tee validation-artifacts/hugo-version.txt
+          python --version | tee validation-artifacts/python-version.txt
+
+      - name: Build with Hugo
+        run: |
+          set -o pipefail
+          hugo --environment production --gc --minify --noBuildLock 2>&1 | tee validation-artifacts/hugo-build.log
+
+      - name: Run schema check
+        run: |
+          set -o pipefail
+          python scripts/schema-check.py ./public 2>&1 | tee validation-artifacts/schema-check.log
+
+      - name: Run SEO check
+        run: |
+          set +e
+          python scripts/seo-check.py ./public > validation-artifacts/seo-check.log 2>&1
+          seo_status=$?
+          echo "seo_check_exit_code=$seo_status" | tee validation-artifacts/seo-check-status.txt
+          cat validation-artifacts/seo-check.log
+          exit 0
+
+      - name: Record rendered output inventory
+        run: |
+          find public -type f -print0 | sort -z | xargs -0 sha256sum > validation-artifacts/rendered-sha256.txt
+          find public -type f | sort > validation-artifacts/rendered-files.txt
+          printf "html_files=%s\n" "$(find public -type f -name '*.html' | wc -l)" | tee validation-artifacts/rendered-counts.txt
+          printf "total_files=%s\n" "$(find public -type f | wc -l)" | tee -a validation-artifacts/rendered-counts.txt
+
+      - name: Upload validation artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: phase-2-1r-6c-validation
+          path: |
+            public
+            validation-artifacts
+          if-no-files-found: error
+          retention-days: 7
+
