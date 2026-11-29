@@ -1,9 +1,11 @@
 ---
-title: "Plastic Overmolding | Supplier Review Guide"
-description: "Review plastic overmolding design, material-pairing questions and supplier checks to prepare before requesting an overmolding quote."
+title: "Plastic Overmolding | Material Pairing & RFQ Guide"
+description: "Plan plastic overmolding around substrate bonding, material pairing, tooling, validation and supplier questions before an RFQ."
 keywords:
     - "overmolding"
     - "plastic overmolding"
+    - "plastic overmolding china"
+    - "overmolding services china"
     - "multi-material injection molding"
     - "soft touch overmolding"
     - "overmolding project planning"
@@ -31,6 +33,8 @@ schema:
 
 Overmolding combines a rigid substrate with a second material to add grip, sealing, protection or another function. A successful supplier review connects material compatibility, tool design, bonding, process control and measurement to the actual application.
 
+The sourcing decision should start with the function of the second material. A soft-touch surface, environmental seal, electrical isolation layer and wear surface create different material, tooling and test requirements. Define that function before comparing supplier quotations.
+
 ## Start With the Function and Failure Mode
 
 Define what the overmolded material must do and what would constitute failure. For a grip, the requirement may include feel, wear and adhesion. For a seal, compression, chemical compatibility and flash control may be critical.
@@ -42,6 +46,19 @@ The project brief should identify the substrate, proposed overmold material, pro
 Material selection should be based on the required bond mechanism and service conditions. Temperature, chemicals, flexibility, color, surface energy and sterilization or cleaning requirements may all affect the selection.
 
 Ask for evidence that the proposed material pair has been evaluated under comparable conditions. A general compatibility table can guide discussion but does not prove a specific manufacturing result.
+
+## Overmolding, Insert Molding, or Two-Shot?
+
+Choose the process from the assembly and material requirement:
+
+| Requirement | Process to evaluate | Main project question |
+|---|---|---|
+| Plastic formed around a metal insert or contact | [Insert molding](/en/insert-molding/) | How will insert placement, retention and tool protection be controlled? |
+| Two molded materials combined in one cycle | [Two-shot injection molding](/en/two-shot-injection-molding/) | Does the equipment, tool rotation and material pairing support a one-cycle process? |
+| A second material applied over a preformed substrate | Overmolding | How will substrate condition, bond validation and second-step handling be controlled? |
+| General custom part without a secondary material | [Custom plastic injection molding](/en/custom-plastic-injection-molding/) | Is a single-material tool the simpler commercial choice? |
+
+These processes can overlap in supplier terminology. The buyer should ask for the proposed sequence, tool count, substrate source and validation method so quotations describe the same manufacturing route.
 
 ## Define Bond Validation
 
@@ -69,6 +86,12 @@ Where lot identification is required, clarify material records, process records,
 - Which operations are internal or outsourced?
 - What inspection and lot records are available?
 - How are engineering changes and tool maintenance managed?
+
+## China Overmolding Supplier Review
+
+For projects evaluating a China-based supplier, keep the comparison on verifiable project requirements rather than location or a general capability statement. Confirm the legal entity and manufacturing site that will receive the work, the operations performed there, the responsible quality function and the records available for the proposed program.
+
+Ask which sample, first-article and production records can be tied to the exact material pair and facility. Clarify language, drawing revision, approval, packaging and shipping responsibilities in the quotation. Read the broader [plastic injection molding services guide](/en/plastic-injection-molding-services/) when the requirement includes tooling, molding and secondary operations.
 
 ## Overmolding RFQ Checklist
 
