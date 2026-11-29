@@ -31,7 +31,17 @@ schema:
 
 A mold is a production asset that must deliver the required part, quantity, appearance and quality evidence for a defined program. A useful tooling comparison therefore goes beyond the cavity count and headline price. The buyer needs to compare the complete tool specification, qualification plan, ownership terms and lifecycle responsibilities.
 
-This guide provides a buyer framework for existing injection mold manufacturing opportunities. It does not confirm that any specific tooling service or capacity is available from PlasticMolder.
+This guide provides a buyer framework for new injection mold manufacturing opportunities. It does not confirm that any specific tooling service or capacity is available from PlasticMolder.
+
+## Choose the Right Tooling Page for the Decision
+
+| Buyer need | Primary guidance | Record to prepare |
+|---|---|---|
+| Specify and compare a new production mold | This mold-manufacturing guide | Part requirements, tool architecture, qualification and ownership |
+| Understand existing tool-system terminology and maintenance questions | [Plastic injection mold tooling](/en/plastic-injection-mold-tooling/) | Current tool condition, maintenance history and change requirements |
+| Evaluate development or bridge-production tooling | [Rapid tooling](/en/rapid-tooling/) | Expected quantity, timing, material and production-transfer plan |
+
+Keeping these decisions separate reduces the chance that a broad tooling query is matched with a page that does not answer the buyer's immediate question.
 
 ## Start With the Production Requirement
 

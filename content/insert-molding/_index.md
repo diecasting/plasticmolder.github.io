@@ -1,9 +1,10 @@
 ---
-title: "Insert Molding | RFQ & Requirements Guide"
-description: "Plan insert molding projects around insert retention, placement, substrate preparation, tooling, inspection and RFQ evidence before quotation."
+title: "Insert Molding Services | RFQ Requirements Guide"
+description: "Plan insert molding services and insert injection molding projects around retention, placement, substrate preparation, tooling, inspection and RFQ evidence."
 keywords:
     - "insert molding"
     - "insert molding services"
+    - "insert injection molding"
     - "metal insert molding"
     - "insert retention"
     - "insert molding RFQ"
@@ -25,11 +26,13 @@ schema:
       answer: "Review how the insert will be located and retained, whether it needs cleaning or preheating, how the operator or automation will load it, and how pull-out, torque or electrical requirements will be verified."
     - question: "What quality evidence should be discussed?"
       answer: "Agree the critical insert position, retention test, visual criteria, material records, first-article expectations, lot traceability and change-control process for the proposed project."
+    - question: "How should insert molding service quotations be compared?"
+      answer: "Compare the insert and part revisions, loading method, preparation steps, substrate grade, tool design, retention tests, inspection records, scrap responsibility and total commercial scope."
 ---
 
 ## Insert Molding: Define Retention Before Comparing Quotes
 
-Insert molding combines a preformed component with a plastic body in one molding cycle. The buyer’s most important decisions are not simply the resin and machine size: insert position, retention, substrate preparation, loading method and verification all determine whether the process can repeat.
+Insert molding services combine a preformed component with a plastic body in one molding cycle. For insert injection molding projects, the buyer’s most important decisions are not simply the resin and machine size: insert position, retention, substrate preparation, loading method and verification all determine whether the process can repeat.
 
 Start with the function of the insert. A threaded insert may be controlled by torque and pull-out performance. A contact or terminal may depend on position and electrical isolation. A bushing may be controlled by concentricity and wear. The requirement should identify the characteristic that makes the assembled part function.
 
@@ -46,6 +49,19 @@ Start with the function of the insert. A threaded insert may be controlled by to
 | Tool ownership and change control | Clarifies responsibility for insert-related tool changes |
 
 If the insert preparation or placement method is left to assumption, two quotations may price different production systems. Make the loading, orientation and verification method explicit.
+
+## Compare Insert Molding Services on the Same Scope
+
+| Quotation area | Evidence that makes the offer comparable |
+|---|---|
+| Insert scope | Current insert drawing, material, coating, cleanliness and supply responsibility |
+| Placement | Datum scheme, tolerance, loading orientation and mistake-proofing method |
+| Tool design | Locating method, shut-offs, insert protection, maintenance access and cavitation |
+| Process preparation | Cleaning, drying, preheat, bonding aid or other required steps |
+| Verification | Pull-out, torque, position, electrical, visual and destructive-test methods |
+| Commercial scope | Insert handling, qualification samples, scrap, packaging and change responsibility |
+
+For projects sourcing insert injection molding from suppliers in different regions, including China-based suppliers, apply the same evidence standard. Supplier location does not replace confirmation of the contracting entity, production site, process ownership and project-specific quality records.
 
 ## Review Insert Location and Tool Design
 

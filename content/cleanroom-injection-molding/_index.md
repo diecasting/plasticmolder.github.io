@@ -1,9 +1,10 @@
 ---
-title: "Cleanroom Molding | Buyer Verification Guide"
-description: "Verify cleanroom injection molding scope through room class, process boundaries, personnel controls, monitoring, validation and change-management evidence."
+title: "Cleanroom Molding Supplier | Verification Guide"
+description: "Verify cleanroom molding supplier scope through room class, process boundaries, personnel controls, monitoring, validation and change-management evidence."
 keywords:
     - "cleanroom injection molding"
     - "cleanroom molding supplier"
+    - "cleanroom molding manufacturer"
     - "controlled environment molding"
     - "cleanroom supplier verification"
     - "cleanroom validation"
@@ -25,6 +26,8 @@ schema:
       answer: "Room classification, monitoring, gowning, environmental control, cleaning, validation and quality-system claims should be tied to the exact legal entity, facility, room and project scope."
     - question: "How should cleanroom change control be reviewed?"
       answer: "Ask how room classification, airflow, pressure, personnel flow, equipment, cleaning, resin handling or process changes are assessed for impact before implementation."
+    - question: "How should cleanroom molding suppliers be compared?"
+      answer: "Compare the exact legal entity, facility, room, classification standard, controlled process boundary, monitoring records, validation responsibilities, outsourcing and change-control evidence before comparing commercial terms."
 ---
 
 ## Cleanroom Injection Molding: Verify the Controlled Scope
@@ -32,6 +35,17 @@ schema:
 Cleanroom injection molding is a facility and process-control requirement, not simply a molding service label. The buyer should determine which operations require a controlled environment, what room classification and standard apply, how materials and people enter the area, and what monitoring records demonstrate ongoing control.
 
 A supplier page or photograph does not establish that a specific facility and production scope meet the project requirement. Verification should connect the claimed cleanroom to the exact legal entity, site, room and manufacturing steps proposed.
+
+## Cleanroom Supplier Qualification Stages
+
+| Stage | Evidence to verify | Why it matters |
+|---|---|---|
+| Identity | Legal entity, site, room and proposed production scope | Prevents a claim from being attributed to the wrong facility |
+| Environment | Required standard, classification and current monitoring basis | Establishes the controlled condition being requested |
+| Process boundary | Steps performed inside and outside the room | Makes material, personnel and packaging risks visible |
+| Qualification | Protocols, approvals and project-specific acceptance evidence | Separates a facility description from project validation |
+| Change control | Triggers for layout, airflow, equipment, cleaning or process changes | Protects the approved condition through production |
+| Outsourcing | Any step performed elsewhere and the evidence route | Prevents an unverified operation from being assumed part of the scope |
 
 ## Define the Controlled Process Boundary
 
@@ -75,6 +89,7 @@ Clarify who writes and approves protocols, who executes them and how deviations 
 - Agree protocol ownership and validation evidence.
 - Confirm how room or process changes are assessed.
 - Record whether any step is outsourced or performed elsewhere.
+- Use the [precision plastic components guide](/en/precision-plastic-components/) when dimensional and inspection requirements need a separate data pack.
 
 ## Related Project Guidance
 

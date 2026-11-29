@@ -1,8 +1,9 @@
 ---
-title: "Precision Plastic Components | Buyer Guide"
-description: "Prepare precision plastic component drawings with functional tolerances, datum strategy, material constraints and an inspection plan suppliers can quote."
+title: "Precision Plastic Components | Molded Parts Guide"
+description: "Plan molded precision plastic components with functional tolerances, datum strategy, material constraints, inspection requirements and a quotation-ready RFQ."
 keywords:
     - "precision plastic components"
+    - "molded precision plastic components"
     - "precision plastic parts"
     - "component drawing requirements"
     - "tolerance planning"
@@ -20,7 +21,7 @@ categories:
     - "capabilities"
 schema:
   faq:
-    - question: "How should critical tolerances be communicated?"
+    - question: "How should molded precision plastic components be specified?"
       answer: "Identify the functional interface, datum scheme, material, feature geometry and inspection method. Confirm feasibility against part-specific evidence before approving a quotation."
     - question: "What measurement documentation should a buyer request?"
       answer: "Ask for the proposed measurement method, equipment, calibration status, sampling plan, uncertainty treatment and reporting format for the critical characteristics."
@@ -30,13 +31,26 @@ schema:
 
 ## Precision Plastic Components: What to Clarify Before an RFQ
 
-Precision-component sourcing starts with the function of the part, not a generic tolerance number. Buyers should identify the interface that controls fit, sealing, signal performance or assembly, then ask how that requirement will be manufactured and measured for the specific material and tool.
+Precision-component sourcing starts with the function of the part, not a generic tolerance number. Buyers evaluating molded precision plastic components should identify the interface that controls fit, sealing, signal performance or assembly, then ask how that requirement will be manufactured and measured for the specific material and tool.
 
 ## Start With the Functional Requirement
 
 For each critical feature, define why the tolerance matters. Include the mating part, datum references, allowable deviation and the failure mode the requirement protects. A drawing that assigns the same tight tolerance to every surface can increase cost without improving the function that determines acceptance.
 
 The RFQ should state the target resin or performance requirement, expected annual volume, program life, cosmetic class and any regulatory or documentation needs. These inputs allow technical feasibility and commercial assumptions to be reviewed against the actual project.
+
+## Build a Quotation-Ready Component Data Pack
+
+Give every supplier the same controlled data pack so dimensional and commercial assumptions can be compared:
+
+- Current 2D drawing with revision, datums and critical characteristics.
+- Native or neutral 3D model matching the released drawing.
+- Exact resin, grade, color and permitted alternatives.
+- Annual volume, launch quantity, forecast life and packaging assumptions.
+- Inspection, documentation, regulatory and approval requirements.
+- Tooling ownership, maintenance and engineering-change expectations.
+
+List unresolved decisions separately. A supplier should not silently complete a critical requirement through an assumption that is absent from the comparison.
 
 ## Tolerance Decision Table
 
@@ -90,6 +104,12 @@ Where a capability is outsourced, the quotation and project plan should identify
 Compare quotations using the same drawing revision, material, volume, quality level, packaging and delivery assumptions. Confirm what is included for DFM review, tooling, tryout, first-article inspection, production validation, logistics and engineering changes.
 
 The lowest piece price is not a complete comparison when tooling ownership, inspection burden, change costs or delivery assumptions differ.
+
+## Questions That Separate Molded Components from Drawing-Only Quotes
+
+Ask each supplier to explain how the proposed process accounts for material shrinkage, anisotropy, gate location, cooling, warpage, ejection and assembly interfaces. Request the basis for capability claims and identify which characteristics still require sampling or process studies.
+
+For material-sensitive projects, compare the exact requirement with the [nylon and PA66 guide](/en/nylon-injection-molding/) or [PEEK guide](/en/peek-injection-molding/) before asking suppliers to quote. The [cleanroom molding guide](/en/cleanroom-injection-molding/) and [precision medical molding guide](/en/precision-medical-molding/) provide additional questions when the project includes controlled-environment or regulated scope.
 
 ## Related Capabilities
 
