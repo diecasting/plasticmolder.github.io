@@ -34,7 +34,7 @@
       <h1 class="hero-title">{{ .Title | default $localized.name }}</h1>
       <p class="hero-description">{{ with .Params.hero_subtitle }}{{ . }}{{ else }}{{ with .Description }}{{ . }}{{ else }}{{ $localized.slogan }}{{ end }}{{ end }}</p>
       <div class="hero-cta">
-        <a href="#rfq" class="btn btn-primary btn-lg">Send Project for Review</a>
+        <a href="#rfq" class="btn btn-primary btn-lg">{{ with .Params.hero_cta }}{{ . }}{{ else }}Send Project for Review{{ end }}</a>
       </div>
     </div>
     <div class="hero-media">

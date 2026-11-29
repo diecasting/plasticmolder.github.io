@@ -119,7 +119,7 @@ The piece price is the visible part of cost; the tool, resin grade, cavitation, 
 
 ## Related Capabilities
 
-Explore the surrounding services that feed into a complete program: [Custom Plastic Injection Molding](/en/custom-plastic-injection-molding/) for bespoke geometry, [Precision Injection Molding](/en/precision-injection-molding/) for tight-tolerance components, [Injection Mold Manufacturing](/en/plastic-injection-mold-manufacturing/) for the tooling that defines part quality, [Prototype Injection Molding](/en/prototype-injection-molding/) for pre-production validation, and [Low Volume Injection Molding](/en/low-volume-injection-molding/) for short runs. The full capability overview is on the [homepage](/en/).
+Explore the surrounding services that feed into a complete program: [Custom Plastic Injection Molding](/en/custom-plastic-injection-molding/) for bespoke geometry, [Precision Injection Molding](/en/precision-injection-molding/) for tight-tolerance components, [Injection Mold Manufacturing](/en/plastic-injection-mold-manufacturing/) for the tooling that defines part quality, [Prototype Injection Molding](/en/prototype-injection-molding/) for pre-production validation, [Low Volume Injection Molding](/en/low-volume-injection-molding/) for short runs, and [High Volume Injection Molding](/en/high-volume-production-molding/) for repeat-production planning. The full capability overview is on the [homepage](/en/).
 ## Project Review Checklist
 
 - Confirm the current drawing and revision.
