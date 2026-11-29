@@ -85,4 +85,4 @@ Engineering changes should have a defined request, technical review, price, time
 
 ## Related Project Guidance
 
-Review [plastic injection molding tooling](/en/plastic-injection-mold-tooling/) for supporting tool-system topics, [prototype injection molding](/en/prototype-injection-molding/) for development tooling and [low volume injection molding](/en/low-volume-injection-molding/) for bridge-production questions. Program-level responsibility is covered in the [OEM plastic parts guide](/en/oem-plastic-parts-manufacturer/).
+Review [plastic injection molding tooling](/en/plastic-injection-mold-tooling/) for supporting tool-system topics, [insert molding](/en/insert-molding/) for combined metal-plastic requirements, [prototype injection molding](/en/prototype-injection-molding/) for development tooling and [low volume injection molding](/en/low-volume-injection-molding/) for bridge-production questions. Program-level responsibility is covered in the [OEM plastic parts guide](/en/oem-plastic-parts-manufacturer/).

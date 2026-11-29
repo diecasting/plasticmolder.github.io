@@ -1,6 +1,6 @@
 ---
-title: "Nylon Injection Molding | Material Guide"
-description: "Plan nylon injection molding requirements around grade, moisture, shrinkage, mechanical load, chemical exposure, tooling and inspection needs."
+title: "Nylon & PA66 Injection Molding"
+description: "Plan nylon and PA66 injection molding requirements around grade, moisture, shrinkage, mechanical load, chemical exposure, tooling and inspection needs."
 keywords:
     - "nylon injection molding"
     - "PA6 plastic"

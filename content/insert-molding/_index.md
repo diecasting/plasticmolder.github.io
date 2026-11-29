@@ -85,4 +85,4 @@ Insert molding can reduce assembly steps, but it adds process dependencies. The 
 
 ## Related Project Guidance
 
-Use the [OEM plastic parts supplier guide](/en/oem-plastic-parts-manufacturer/) for program-level responsibility, [overmolding](/en/overmolding/) for multi-material surface requirements, and [two-shot injection molding](/en/two-shot-injection-molding/) when the process decision involves sequential molded materials.
+Use the [OEM plastic parts supplier guide](/en/oem-plastic-parts-manufacturer/) for program-level responsibility, [overmolding](/en/overmolding/) for multi-material surface requirements, [two-shot injection molding](/en/two-shot-injection-molding/) when the process decision involves sequential molded materials, and the [injection mold manufacturing guide](/en/plastic-injection-mold-manufacturing/) for tool ownership and qualification decisions.

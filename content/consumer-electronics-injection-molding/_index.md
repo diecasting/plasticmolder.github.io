@@ -1,8 +1,10 @@
 ---
-title: "Electronics Injection Molding | Design Guide"
-description: "Define cosmetic, thin-wall, assembly and inspection requirements for consumer electronics injection molded parts before requesting supplier quotes."
+title: "Consumer Electronics Parts | Molding Guide"
+description: "Review consumer electronics plastic parts and ABS enclosure requirements for cosmetics, thin walls, connectors, assembly and RFQ inspection planning."
 keywords:
     - "consumer electronics injection molding"
+    - "consumer electronics plastic parts"
+    - "ABS enclosure molding"
     - "electronics enclosure molding"
     - "thin wall design considerations"
     - "cosmetic requirement planning"
@@ -96,4 +98,4 @@ This information helps separate design questions from commercial assumptions. An
 
 ## Related Capabilities
 
-Review [precision injection molding](/en/precision-injection-molding/) for tight-tolerance questions, [two-shot injection molding](/en/two-shot-injection-molding/) for multi-material shells, [insert molding](/en/insert-molding/) for metal-plastic components, or [OEM plastic parts manufacturing](/en/oem-plastic-parts-manufacturer/) for contract-program planning. Return to the [homepage](/en/) for the broader project overview.
+Review [precision injection molding](/en/precision-injection-molding/) for tight-tolerance questions, [two-shot injection molding](/en/two-shot-injection-molding/) for multi-material shells, [insert molding](/en/insert-molding/) for metal-plastic components, [injection mold manufacturing](/en/plastic-injection-mold-manufacturing/) for tool qualification and ownership, or [OEM plastic parts manufacturing](/en/oem-plastic-parts-manufacturer/) for contract-program planning. Return to the [homepage](/en/) for the broader project overview.
