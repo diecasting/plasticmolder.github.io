@@ -1,12 +1,44 @@
 {{- $lang := .Page.Language.Lang -}}
 {{- $org := hugo.Data.schema.organization -}}
 {{- $localized := index $org $lang -}}
+{{- $heroImages := dict
+  "automotive-injection-molding" "images/ev-battery-plastic-components.webp"
+  "cleanroom-injection-molding" "images/medical-grade-plastic-parts.webp"
+  "custom-plastic-injection-molding" "images/custom-plastic-parts-manufacturing.webp"
+  "custom-plastic-parts-manufacturer" "images/custom-plastic-parts-manufacturing.webp"
+  "ev-battery-components-molding" "images/ev-battery-plastic-components.webp"
+  "insert-molding" "images/custom-plastic-parts-manufacturing.webp"
+  "medical-device-components-molding" "images/medical-grade-plastic-parts.webp"
+  "medical-plastic-injection-molding" "images/medical-grade-plastic-parts.webp"
+  "overmolding" "images/custom-plastic-parts-manufacturing.webp"
+  "peek-injection-molding" "images/medical-grade-plastic-parts.webp"
+  "plastic-connectors-molding" "images/ev-battery-plastic-components.webp"
+  "plastic-injection-mold-manufacturing" "images/custom-plastic-parts-manufacturing.webp"
+  "plastic-injection-mold-tooling" "images/custom-plastic-parts-manufacturing.webp"
+  "precision-medical-molding" "images/medical-grade-plastic-parts.webp"
+  "precision-plastic-components" "images/custom-plastic-parts-manufacturing.webp"
+  "rapid-tooling" "images/custom-plastic-parts-manufacturing.webp"
+  "tpu-injection-molding" "images/ev-battery-plastic-components.webp"
+  "two-shot-injection-molding" "images/custom-plastic-parts-manufacturing.webp"
+-}}
+{{- $heroImage := .Params.image -}}
+{{- if not $heroImage -}}
+  {{- with .Params.service -}}
+    {{- $heroImage = index $heroImages . -}}
+  {{- end -}}
+  {{- $heroImage = default "images/plastic-injection-molding-factory.webp" $heroImage -}}
+{{- end -}}
 <section class="section section-hero">
-  <div class="container hero-copy">
-    <h1 class="hero-title">{{ .Title | default $localized.name }}</h1>
-    <p class="hero-description">{{ with .Params.hero_subtitle }}{{ . }}{{ else }}{{ with .Description }}{{ . }}{{ else }}{{ $localized.slogan }}{{ end }}{{ end }}</p>
-    <div class="hero-cta">
-      <a href="#rfq" class="btn btn-primary btn-lg">Send Project for Review</a>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <h1 class="hero-title">{{ .Title | default $localized.name }}</h1>
+      <p class="hero-description">{{ with .Params.hero_subtitle }}{{ . }}{{ else }}{{ with .Description }}{{ . }}{{ else }}{{ $localized.slogan }}{{ end }}{{ end }}</p>
+      <div class="hero-cta">
+        <a href="#rfq" class="btn btn-primary btn-lg">Send Project for Review</a>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="{{ $heroImage | absURL }}" alt="{{ .Title | plainify }} project reference image" width="640" height="500" loading="eager" fetchpriority="high" decoding="async">
     </div>
   </div>
 </section>
