@@ -1,0 +1,101 @@
+default_profile = "mold_machining_hall"
+
+[profiles.mold_machining_hall]
+small = "images/mold-machining-hall-800.webp"
+large = "images/mold-machining-hall-1600.webp"
+small_width = 800
+width = 1600
+height = 1200
+alt = "Row of machining centers and steel mold plates in a manufacturing hall"
+class = ""
+
+[profiles.mold_manufacturing_floor]
+small = "images/mold-manufacturing-floor-640.webp"
+large = "images/mold-manufacturing-floor-1280.webp"
+small_width = 640
+width = 1280
+height = 720
+alt = "Steel injection mold assemblies and machining equipment on a manufacturing floor"
+class = ""
+
+[profiles.cnc_mold_machining]
+small = "images/cnc-mold-machining-800.webp"
+large = "images/cnc-mold-machining-1600.webp"
+small_width = 800
+width = 1600
+height = 1200
+alt = "CNC machining spindle cutting a steel mold plate with coolant"
+class = ""
+
+[profiles.quality_metrology_lab]
+small = "images/quality-metrology-lab-800.webp"
+large = "images/quality-metrology-lab-1600.webp"
+small_width = 800
+width = 1600
+height = 1200
+alt = "Computer workstation and coordinate measuring equipment in a quality inspection room"
+class = ""
+
+[profiles.injection_molding_workshop]
+small = "images/injection-molding-workshop-640.webp"
+large = "images/injection-molding-workshop-1280.webp"
+small_width = 640
+width = 1280
+height = 720
+alt = "Technicians working beside injection molding machines in a production workshop"
+class = ""
+
+[profiles.plastic_resin_pellets]
+small = "images/plastic-resin-pellets-640.webp"
+large = "images/plastic-resin-pellets-1280.webp"
+small_width = 640
+width = 1280
+height = 720
+alt = "Close-up of yellow plastic resin pellets used as injection molding feedstock"
+class = ""
+
+[profiles.mold_design_cross_section]
+small = "images/mold-design-cross-section-640.webp"
+large = "images/mold-design-cross-section-1280.webp"
+small_width = 640
+width = 1280
+height = 720
+alt = "Labeled cross-section diagram of a plastic injection mold showing cavities, ejector pins and cooling channels"
+class = "hero-media-contain"
+
+[mapping]
+"abs-injection-molding" = "plastic_resin_pellets"
+"assembly-secondary-operations" = "injection_molding_workshop"
+"automotive-injection-molding" = "injection_molding_workshop"
+"cleanroom-injection-molding" = "mold_machining_hall"
+"consumer-electronics-injection-molding" = "mold_machining_hall"
+"custom-plastic-injection-molding" = "injection_molding_workshop"
+"custom-plastic-parts-manufacturer" = "mold_manufacturing_floor"
+"enclosures-housings-molding" = "mold_machining_hall"
+"ev-battery-components-molding" = "mold_machining_hall"
+"high-volume-production-molding" = "injection_molding_workshop"
+"industrial-plastic-injection-molding" = "mold_manufacturing_floor"
+"insert-molding" = "mold_manufacturing_floor"
+"low-volume-injection-molding" = "mold_machining_hall"
+"medical-device-components-molding" = "quality_metrology_lab"
+"medical-plastic-injection-molding" = "injection_molding_workshop"
+"nylon-injection-molding" = "plastic_resin_pellets"
+"oem-plastic-parts-manufacturer" = "mold_manufacturing_floor"
+"overmolding" = "cnc_mold_machining"
+"peek-injection-molding" = "plastic_resin_pellets"
+"plastic-connectors-molding" = "quality_metrology_lab"
+"plastic-gears-bushings-molding" = "quality_metrology_lab"
+"plastic-injection-mold-manufacturing" = "mold_manufacturing_floor"
+"plastic-injection-mold-tooling" = "cnc_mold_machining"
+"plastic-injection-molding" = "mold_design_cross_section"
+"plastic-injection-molding-services" = "injection_molding_workshop"
+"polycarbonate-injection-molding" = "plastic_resin_pellets"
+"polypropylene-injection-molding" = "plastic_resin_pellets"
+"precision-injection-molding" = "quality_metrology_lab"
+"precision-medical-molding" = "quality_metrology_lab"
+"precision-plastic-components" = "quality_metrology_lab"
+"prototype-injection-molding" = "cnc_mold_machining"
+"rapid-tooling" = "cnc_mold_machining"
+"thin-wall-injection-molding" = "mold_design_cross_section"
+"tpu-injection-molding" = "plastic_resin_pellets"
+"two-shot-injection-molding" = "cnc_mold_machining"

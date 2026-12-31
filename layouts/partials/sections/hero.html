@@ -1,33 +1,8 @@
 {{- $lang := .Page.Language.Lang -}}
 {{- $org := hugo.Data.schema.organization -}}
 {{- $localized := index $org $lang -}}
-{{- $heroImages := dict
-  "automotive-injection-molding" "images/ev-battery-plastic-components.webp"
-  "cleanroom-injection-molding" "images/medical-grade-plastic-parts.webp"
-  "custom-plastic-injection-molding" "images/custom-plastic-parts-manufacturing.webp"
-  "custom-plastic-parts-manufacturer" "images/custom-plastic-parts-manufacturing.webp"
-  "ev-battery-components-molding" "images/ev-battery-plastic-components.webp"
-  "insert-molding" "images/custom-plastic-parts-manufacturing.webp"
-  "medical-device-components-molding" "images/medical-grade-plastic-parts.webp"
-  "medical-plastic-injection-molding" "images/medical-grade-plastic-parts.webp"
-  "overmolding" "images/custom-plastic-parts-manufacturing.webp"
-  "peek-injection-molding" "images/medical-grade-plastic-parts.webp"
-  "plastic-connectors-molding" "images/ev-battery-plastic-components.webp"
-  "plastic-injection-mold-manufacturing" "images/custom-plastic-parts-manufacturing.webp"
-  "plastic-injection-mold-tooling" "images/custom-plastic-parts-manufacturing.webp"
-  "precision-medical-molding" "images/medical-grade-plastic-parts.webp"
-  "precision-plastic-components" "images/custom-plastic-parts-manufacturing.webp"
-  "rapid-tooling" "images/custom-plastic-parts-manufacturing.webp"
-  "tpu-injection-molding" "images/ev-battery-plastic-components.webp"
-  "two-shot-injection-molding" "images/custom-plastic-parts-manufacturing.webp"
--}}
-{{- $heroImage := .Params.image -}}
-{{- if not $heroImage -}}
-  {{- with .Params.service -}}
-    {{- $heroImage = index $heroImages . -}}
-  {{- end -}}
-  {{- $heroImage = default "images/plastic-injection-molding-factory.webp" $heroImage -}}
-{{- end -}}
+{{- $profile := partial "image-profile.html" . -}}
+{{- $heroAlt := .Params.image_alt | default $profile.alt -}}
 <section class="section section-hero">
   <div class="container hero-grid">
     <div class="hero-copy">
@@ -38,7 +13,16 @@
       </div>
     </div>
     <div class="hero-media">
-      <img src="{{ $heroImage | absURL }}" alt="{{ .Title | plainify }} project reference image" width="640" height="500" loading="eager" fetchpriority="high" decoding="async">
+      <img src="{{ $profile.large | absURL }}"
+           srcset="{{ $profile.small | absURL }} {{ $profile.small_width }}w, {{ $profile.large | absURL }} {{ $profile.width }}w"
+           sizes="(max-width: 900px) calc(100vw - 36px), 600px"
+           alt="{{ $heroAlt }}"
+           width="{{ $profile.width }}"
+           height="{{ $profile.height }}"
+           class="{{ $profile.class }}"
+           loading="eager"
+           fetchpriority="high"
+           decoding="async">
     </div>
   </div>
 </section>

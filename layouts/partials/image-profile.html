@@ -1,0 +1,24 @@
+{{- $images := hugo.Data.hero_images -}}
+{{- $key := $images.default_profile -}}
+
+{{- with .Params.image_profile -}}
+  {{- $key = . -}}
+{{- else -}}
+  {{- if .IsHome -}}
+    {{- $key = "injection_molding_workshop" -}}
+  {{- else if and (eq .Section "categories") (eq .Title "Materials") -}}
+    {{- $key = "plastic_resin_pellets" -}}
+  {{- else -}}
+    {{- with .Params.service -}}
+      {{- with index $images.mapping . -}}
+        {{- $key = . -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $profile := index $images.profiles $key -}}
+{{- if not $profile -}}
+  {{- $profile = index $images.profiles $images.default_profile -}}
+{{- end -}}
+{{- return $profile -}}
